@@ -516,7 +516,7 @@
 <rect x="914.5" y="150" width="11" height="14" rx="2" fill="#252455"/>
 <rect x="927.5" y="150" width="11" height="14" rx="2" fill="#252455"/>
 <rect x="940.5" y="150" width="11" height="14" rx="2" fill="#252455"/>
-<rect x="953.5" y="150" width="11" height="14" rx="2" fill="#584EAF"/>
+<rect x="953.5" y="150" width="11" height="14" rx="2" fill="#8974DA"/>
 <rect x="407" y="150" width="12" height="14" rx="2" fill="#BBFAFF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-2.74s" dur="10s" repeatCount="indefinite"/></rect>
 <g opacity="0">
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005800;0.109040;0.116000;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
