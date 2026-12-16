@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.request import urlopen
 
 DESTINO = Path(__file__).resolve().parents[1] / "assets" / "atividade.svg"
-CORES = ("#492574", "#7042ad", "#8243e9", "#b477ff", "#efb7ff")
+CORES = ("#1B1B4B", "#665AB8", "#8974DA", "#A78BFA", "#D7CAFF")
 
 
 class Calendario(HTMLParser):
@@ -31,17 +31,17 @@ def desenhar(dias):
     partes = [f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192">
 <title>Contribuições de {inicio:%d/%m/%Y} a {fim:%d/%m/%Y}</title>
 <style>
-  text{{font:16px Arial,sans-serif;fill:#e1caff}}
+  text{{font:16px Arial,sans-serif;fill:#D4D7E5}}
 </style>
 <defs>
   <linearGradient id="onda">
-    <stop stop-color="#c689ff" stop-opacity="0"/>
-    <stop offset=".8" stop-color="#dfbfff" stop-opacity=".38"/>
+    <stop stop-color="#E8DDFF" stop-opacity="0"/>
+    <stop offset=".8" stop-color="#E8DDFF" stop-opacity=".38"/>
     <stop offset=".9" stop-color="#fff" stop-opacity=".72"/>
-    <stop offset="1" stop-color="#f8dfff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#F4EFFF" stop-opacity="0"/>
   </linearGradient>
 </defs>
-<rect width="1000" height="192" rx="18" fill="#2f0e58"/>
+<rect width="1000" height="192" rx="18" fill="#312E81"/>
 <text x="28" y="34">{inicio:%d/%m/%Y} — {fim:%d/%m/%Y}</text>
 <text x="498" y="34">Menos</text><text x="652" y="34">Mais</text>"""]
     for i, cor in enumerate(CORES):
@@ -69,10 +69,10 @@ def desenhar(dias):
         for i, (x, y) in enumerate(origem):
             for j, (u, v) in enumerate(destino):
                 caminho = f'M{x} {y}L{u} {v}'
-                partes.append(f'<path d="{caminho}" stroke="#8753bc"/>')
+                partes.append(f'<path d="{caminho}" stroke="#8881CF"/>')
                 if (i + j) % 3 == 0:
                     atraso = (camada * 0.5 + i * 0.27 + j * 0.12) % 2
-                    partes.append(f'<circle r="3" fill="#f9e4ff"><animateMotion path="{caminho}" '
+                    partes.append(f'<circle r="3" fill="#F4EFFF"><animateMotion path="{caminho}" '
                                   f'begin="{atraso-2:.2f}s" dur="2s" repeatCount="indefinite"/></circle>')
     for k, camada in enumerate(camadas):
         for i, (x, y) in enumerate(camada):
@@ -81,8 +81,8 @@ def desenhar(dias):
                 cor = CORES[nivel]
             else:
                 cor = CORES[k+1]
-            partes.append(f'<circle cx="{x}" cy="{y}" r="{4+k}" fill="{cor}" stroke="#d5adff"/>')
-    partes.append("""<circle cx="954" cy="113" r="7" stroke="#f2ccff" stroke-width="2" fill="none">
+            partes.append(f'<circle cx="{x}" cy="{y}" r="{4+k}" fill="{cor}" stroke="#A78BFA"/>')
+    partes.append("""<circle cx="954" cy="113" r="7" stroke="#E8DDFF" stroke-width="2" fill="none">
   <animate attributeName="r" values="7;22" dur="2s" repeatCount="indefinite"/>
   <animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite"/>
 </circle>
