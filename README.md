@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.webp">
-    <img src="assets/banner.webp" width="100%" alt="Alexandre Sousa · Ciência de Dados e Engenharia de IA · Brasília, DF">
-  </picture>
+  <a href="assets/banner-static.webp" title="Abrir versão estática"><img src="assets/banner.webp" width="100%" alt="Alexandre Sousa · Ciência de Dados e Engenharia de IA · Brasília, DF"></a>
 </p>
 
 <p align="center">
