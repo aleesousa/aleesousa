@@ -1,12 +1,13 @@
-"""Gera o SVG do perfil com as intensidades do calendário público do GitHub."""
+"""Gera o circuito animado usando o calendário público de contribuições."""
 
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import urlopen
+from xml.etree import ElementTree
 
 DESTINO = Path(__file__).resolve().parents[1] / "assets" / "atividade.svg"
-CORES = ("#1B1B4B", "#665AB8", "#8974DA", "#A78BFA", "#D7CAFF")
+CORES = ("#252455", "#584EAF", "#8974DA", "#A78BFA", "#E5DDFF")
 
 
 class Calendario(HTMLParser):
@@ -28,66 +29,120 @@ def desenhar(dias):
         raise ValueError("Calendário incompleto. O SVG anterior será preservado.")
     fim = max(dias)
     inicio = fim - timedelta(days=51 * 7 + (fim.weekday() + 1) % 7)
-    partes = [f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192">
-<title>Contribuições de {inicio:%d/%m/%Y} a {fim:%d/%m/%Y}</title>
-<style>
-  text{{font:16px Arial,sans-serif;fill:#D4D7E5}}
-</style>
-<defs>
-  <linearGradient id="onda">
-    <stop stop-color="#E8DDFF" stop-opacity="0"/>
-    <stop offset=".8" stop-color="#E8DDFF" stop-opacity=".38"/>
-    <stop offset=".9" stop-color="#fff" stop-opacity=".72"/>
-    <stop offset="1" stop-color="#F4EFFF" stop-opacity="0"/>
-  </linearGradient>
-</defs>
-<rect width="1000" height="192" rx="18" fill="#312E81"/>
-<text x="28" y="34">{inicio:%d/%m/%Y} — {fim:%d/%m/%Y}</text>
-<text x="498" y="34">Menos</text><text x="652" y="34">Mais</text>"""]
-    for i, cor in enumerate(CORES):
-        partes.append(f'<rect x="{558+i*17}" y="21" width="13" height="13" rx="3" fill="{cor}"/>')
+    periodo = [inicio + timedelta(days=i) for i in range((fim - inicio).days + 1)]
+    if any(dia not in dias for dia in periodo):
+        raise ValueError("Calendário com lacunas. O SVG anterior será preservado.")
+    niveis = [dias[dia] for dia in periodo]
+    dates = f"{inicio:%d/%m/%Y} a {fim:%d/%m/%Y}"
+    active = sum(n > 0 for n in niveis)
+    label = "dia ativo" if active == 1 else "dias ativos"
+    out = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="314" viewBox="0 0 1000 314" role="img">
+    <title>Circuito de contribuições</title>
+    <desc>Os dias ativos emitem pulsos que percorrem as trilhas da placa até o processador AS.</desc>
+    <defs>
+      <linearGradient id="base" x2="1" y2="1"><stop stop-color="#1B194B"/><stop offset=".6" stop-color="#0D111F"/><stop offset="1" stop-color="#1D1953"/></linearGradient>
+      <linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#D7C9FF"/><stop offset=".52" stop-color="#6553BD"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+      <linearGradient id="die" x2=".45" y2="1"><stop stop-color="#5143AD"/><stop offset="1" stop-color="#15153B"/></linearGradient>
+      <radialGradient id="hot"><stop stop-color="#FFFFFF"/><stop offset=".25" stop-color="#96F8FF" stop-opacity=".86"/><stop offset="1" stop-color="#37DAFF" stop-opacity="0"/></radialGradient>
+      <radialGradient id="halo"><stop stop-color="#B7A5FF"/><stop offset="1" stop-color="#8156FF" stop-opacity="0"/></radialGradient>
+      <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".8" fill="#9385F4" opacity=".2"/></pattern>
+      <g id="via"><circle r="4" fill="#100E2C" stroke="#9081D6" stroke-width="1.6"/><circle r="1.3" fill="#BFB5FF"/></g>
+      <style>text{font-family:Arial,sans-serif;fill:#F3F1FF}.mono{font:15px Consolas,monospace;fill:#D6CFFA;letter-spacing:.5px}</style>
+    </defs>
+    <rect x="1" y="1" width="998" height="312" rx="20" fill="url(#base)" stroke="#413683" stroke-width="2"/>
+    <rect x="5" y="5" width="990" height="304" rx="18" fill="url(#dots)"/>''']
+    emit=out.append
 
-    partes.append('<g id="calendario">')
-    for i in range((fim - inicio).days + 1):
-        dia = inicio + timedelta(days=i)
-        semana, linha = divmod(i, 7)
-        x, y = 28 + 13 * semana, 62 + 15 * linha
-        partes.append(f'<rect x="{x}" y="{y}" width="11" height="12" rx="2.5" fill="{CORES[dias[dia]]}"/>')
-    partes.append("""</g>
-<mask id="dias" style="mask-type:alpha"><use href="#calendario"/></mask>
-<g mask="url(#dias)">
-  <rect x="-102" y="62" width="130" height="102" fill="url(#onda)">
-    <animate attributeName="x" values="-102;704;704" keyTimes="0;.82;1" dur="6s" repeatCount="indefinite"/>
-  </rect>
-</g>""")
+    def trace(d, color='#6552AF', width=2):
+        emit(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linejoin="round" stroke-linecap="round"/>')
 
-    # Cada linha do calendário alimenta um nó. A intensidade reflete as últimas 4 semanas.
-    camadas = [[(712, 68 + 15 * i) for i in range(7)],
-               [(795, 47 + 26 * i) for i in range(6)],
-               [(878, 65 + 32 * i) for i in range(4)], [(954, 113)]]
-    for camada, (origem, destino) in enumerate(zip(camadas, camadas[1:])):
-        for i, (x, y) in enumerate(origem):
-            for j, (u, v) in enumerate(destino):
-                caminho = f'M{x} {y}L{u} {v}'
-                partes.append(f'<path d="{caminho}" stroke="#8881CF"/>')
-                if (i + j) % 3 == 0:
-                    atraso = (camada * 0.5 + i * 0.27 + j * 0.12) % 2
-                    partes.append(f'<circle r="3" fill="#F4EFFF"><animateMotion path="{caminho}" '
-                                  f'begin="{atraso-2:.2f}s" dur="2s" repeatCount="indefinite"/></circle>')
-    for k, camada in enumerate(camadas):
-        for i, (x, y) in enumerate(camada):
-            if k == 0:
-                nivel = max(dias[inicio + timedelta(days=7 * s + i)] for s in range(47, 51))
-                cor = CORES[nivel]
-            else:
-                cor = CORES[k+1]
-            partes.append(f'<circle cx="{x}" cy="{y}" r="{4+k}" fill="{cor}" stroke="#A78BFA"/>')
-    partes.append("""<circle cx="954" cy="113" r="7" stroke="#E8DDFF" stroke-width="2" fill="none">
-  <animate attributeName="r" values="7;22" dur="2s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite"/>
-</circle>
-</svg>""")
-    return "\n".join(partes) + "\n"
+    def pulse(d, start, duration, cycle, color):
+        # A frente do sinal e o seu rastro percorrem a mesma trilha.
+        t=duration/cycle
+        emit(f"""<g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;{.05*t:.6f};{.94*t:.6f};{t:.6f};1" dur="{cycle}s" begin="{start}s" repeatCount="indefinite"/>
+    <path d="{d}" fill="none" pathLength="100" stroke="{color}" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;{t:.6f};1" dur="{cycle}s" begin="{start}s" repeatCount="indefinite"/>
+    </path>
+    <g><animateMotion path="{d}" calcMode="linear" keyPoints="0;1;1" keyTimes="0;{t:.6f};1" dur="{cycle}s" begin="{start}s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>""")
+
+    def via(x,y):
+        emit(f'<use href="#via" x="{x}" y="{y}"/>')
+
+    for x in (22,978):
+        for y in (22,292):
+            emit(f'<circle cx="{x}" cy="{y}" r="6" fill="#080A18" stroke="#655CA0" stroke-width="2"/>')
+            trace(f'M{x-2} {y+2}l4 -4','#857CBA',1.3)
+    for side in (1,-1):
+        for k in range(4):
+            x=137+k*13
+            y=157+side*59
+            endy=157+side*(135-k*10)
+            endx=230+14*k
+            d=f'M{x} {y} V{endy-side*23} l23 {side*23} H{endx}'
+            trace(d)
+            via(endx,endy)
+            if k in (0,2):
+                pulse(d,-(k+1)*.49-(side+1)*.5,1.8,4,'#CDB9FF')
+        for k in range(4):
+            y=157+side*(k+1)*13
+            d=f'M78 {y} H{44+k*8} l-16 {side*16} v{side*27}'
+            trace(d)
+            via(28+k*8,y+side*43)
+        for k in range(3):
+            x=98+13*k
+            y=157+side*(91+10*k)
+            trace(f'M{x} {157+side*59} V{y-side*20}l-20 {side*20}H{38+k*12}')
+            via(38+k*12,y)
+    for y in (67,247):
+        trace(f'M296 {y} H936 l12 {(-9 if y==67 else 9)} h13','#534A94',1.5)
+        via(296,y)
+        via(961,y+(-9 if y==67 else 9))
+        pulse(f'M296 {y}H936',-1 if y==67 else -3,3,4,'#A78BFA')
+    emit(f'<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">{dates}</text>')
+    emit(f'<text x="290" y="289" font-size="17" fill="#D6CFFA">{active} {label}</text>')
+    emit('<text class="mono" x="758" y="289">Menos</text><text class="mono" x="965" y="289" text-anchor="end">Mais</text>')
+    for i,c in enumerate(CORES):
+        emit(f'<rect x="{817+20*i}" y="276" width="15" height="14" rx="3" fill="{c}"/>')
+    # Cada linha é um dia da semana. Somente as células ativas emitem pulsos.
+    for row in range(7):
+        y=94+row*21
+        pin=157+(row-3)*13
+        bend=221+abs(3-row)*10
+        d=f'H{bend} l{-abs(y-pin)} {pin-y} H195'
+        trace(f'M971 {y}'+d, '#564B99',2.4)
+        for x in (277,971):
+            via(x,y)
+        idx=range(row,len(niveis),7)
+        for j in idx:
+            x = 296 + 13 * (j // 7)
+            emit(f'<rect x="{x-5.5}" y="{y-7}" width="11" height="14" rx="2" fill="{CORES[niveis[j]]}"/>')
+        actives=[j for j in idx if niveis[j]]
+        cycle=max(4,len(actives)*2)
+        for k,j in enumerate(actives):
+            x = 296 + 13 * (j // 7)
+            start=round((k*2-row*.73-.55)%cycle-cycle,3)
+            duration=round(1+(x-296)/730,3)
+            emit(f'<rect x="{x-6}" y="{y-7}" width="12" height="14" rx="2" fill="#BBFAFF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;{.6/cycle:.6f};1" begin="{start}s" dur="{cycle}s" repeatCount="indefinite"/></rect>')
+            pulse(f'M{x} {y}'+d,start,duration,cycle,'#86EAFD' if row%2 else '#DEB9FF')
+    emit('<circle cx="137" cy="157" r="104" fill="url(#halo)"><animate attributeName="opacity" values=".22;.67;.22" dur="2s" repeatCount="indefinite"/></circle>')
+    for a in (0,90,180,270):
+        emit(f'<g transform="rotate({a} 137 157)">')
+        for k in range(-4,5):
+            emit(f'<rect x="190" y="{154+k*13}" width="16" height="6" rx="1.5" fill="url(#metal)"/>')
+        emit('</g>')
+    emit('''<rect x="79" y="99" width="116" height="116" rx="11" stroke="url(#metal)" stroke-width="3" fill="#0D1117"/>
+    <rect x="89" y="109" width="96" height="96" rx="6" fill="url(#die)" stroke="#887ADE"/>
+    <rect x="92" y="112" width="90" height="90" rx="5" fill="none" stroke="#BBEEFF" stroke-width="2" stroke-dasharray="26 324" pathLength="350">
+    <animate attributeName="stroke-dashoffset" from="0" to="-350" dur="3s" repeatCount="indefinite"/></rect>
+    <circle cx="101" cy="121" r="2.5" fill="#DBCCFF"/>
+    <text x="137" y="164" text-anchor="middle" font-size="36" letter-spacing="-2" font-weight="bold">AS</text>
+    <text x="137" y="186" text-anchor="middle" style="font:12px Consolas,monospace;letter-spacing:3px;fill:#CFCAFF">CORE</text>
+    </svg>''')
+    svg = "\n".join(out) + "\n"
+    ElementTree.fromstring(svg)
+    return svg
 
 
 if __name__ == "__main__":

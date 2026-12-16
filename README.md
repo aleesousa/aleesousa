@@ -34,5 +34,5 @@
 <h2><img src="assets/github.svg" alt="Atividade no GitHub" height="32"></h2>
 
 <p align="center">
-  <a href="https://github.com/aleesousa?tab=overview"><img src="assets/atividade.svg" width="100%" alt="Calendário de contribuições de @aleesousa nas últimas 52 semanas, conectado a uma rede neural animada"></a>
+  <a href="https://github.com/aleesousa?tab=overview"><img src="assets/atividade.svg" width="100%" alt="Circuito de contribuições de @aleesousa nas últimas 52 semanas. Os dias ativos enviam pulsos ao processador AS."></a>
 </p>
