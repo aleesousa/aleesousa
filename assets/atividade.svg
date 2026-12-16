@@ -1,0 +1,490 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192">
+<title>Contribuições de 21/12/2025 a 16/12/2026</title>
+<style>
+  text{font:16px Arial,sans-serif;fill:#e1caff}
+  .sinal{stroke-dasharray:5 95;animation:fluxo 3s linear infinite}
+  @keyframes fluxo{to{stroke-dashoffset:-100}}
+  @media (prefers-reduced-motion:reduce){.sinal{animation:none;display:none}}
+</style>
+<rect width="1000" height="192" rx="18" fill="#2f0e58"/>
+<text x="28" y="34">21/12/2025 — 16/12/2026</text>
+<text x="498" y="34">Menos</text><text x="652" y="34">Mais</text>
+<rect x="558" y="21" width="13" height="13" rx="3" fill="#492574"/>
+<rect x="575" y="21" width="13" height="13" rx="3" fill="#7042ad"/>
+<rect x="592" y="21" width="13" height="13" rx="3" fill="#8243e9"/>
+<rect x="609" y="21" width="13" height="13" rx="3" fill="#b477ff"/>
+<rect x="626" y="21" width="13" height="13" rx="3" fill="#efb7ff"/>
+<rect x="28" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="28" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="28" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="28" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="28" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="28" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="28" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="41" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="54" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="67" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="80" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="93" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="106" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="119" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="132" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="145" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="145" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="145" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="145" y="107" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="145" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="145" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="145" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="158" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="171" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="171" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="171" y="92" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="171" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="171" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="171" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="171" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="184" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="184" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="184" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="184" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="184" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="184" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="184" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="197" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="197" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="197" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="197" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="197" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="197" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="197" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="210" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="210" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="210" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="210" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="210" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="210" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="210" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="223" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="236" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="249" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="262" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="262" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="262" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="262" y="107" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="262" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="262" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="262" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="275" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="288" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="301" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="314" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="327" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="340" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="353" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="353" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="353" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="353" y="107" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="353" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="353" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="353" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="366" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="379" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="392" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="405" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="418" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="431" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="444" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="457" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="470" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="483" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="496" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="496" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="496" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="496" y="107" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="496" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="496" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="496" y="152" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="509" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="509" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="509" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="509" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="509" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="509" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="509" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="122" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="522" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="535" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="535" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="535" y="92" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="535" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="535" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="535" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="535" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="548" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="548" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="548" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="548" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="548" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="548" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="548" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="561" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="561" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="561" y="92" width="11" height="12" rx="2.5" fill="#efb7ff"/>
+<rect x="561" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="561" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="561" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="561" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="574" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="574" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="574" y="92" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="574" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="574" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="574" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="574" y="152" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="587" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="587" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="587" y="92" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="587" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="587" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="587" y="137" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="587" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="600" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="600" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="600" y="92" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="600" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="600" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="600" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="600" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="613" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="613" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="613" y="92" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="613" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="613" y="122" width="11" height="12" rx="2.5" fill="#b477ff"/>
+<rect x="613" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="613" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="626" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="626" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="626" y="92" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="626" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="626" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="626" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="626" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="639" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="639" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="639" y="92" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="639" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="639" y="122" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="639" y="137" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="639" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="652" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="652" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="652" y="92" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="652" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="652" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="652" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="652" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="665" y="62" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="665" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="665" y="92" width="11" height="12" rx="2.5" fill="#b477ff"/>
+<rect x="665" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="665" y="122" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="665" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="665" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="678" y="62" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="678" y="77" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="678" y="92" width="11" height="12" rx="2.5" fill="#8243e9"/>
+<rect x="678" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="678" y="122" width="11" height="12" rx="2.5" fill="#efb7ff"/>
+<rect x="678" y="137" width="11" height="12" rx="2.5" fill="#7042ad"/>
+<rect x="678" y="152" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="691" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="691" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="691" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
+<rect x="691" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
+<path d="M712 68L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 68L795 47" pathLength="100" class="sinal" style="animation-delay:-3.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 68L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 68L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 68L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 68L795 125" pathLength="100" class="sinal" style="animation-delay:-3.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 68L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 68L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 99" pathLength="100" class="sinal" style="animation-delay:-2.6s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 83L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M712 83L795 177" pathLength="100" class="sinal" style="animation-delay:-2.6s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 98L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 98L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 98L795 73" pathLength="100" class="sinal" style="animation-delay:-2.2s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 98L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 98L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 98L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 98L795 151" pathLength="100" class="sinal" style="animation-delay:-2.2s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 98L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M712 113L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 113L795 47" pathLength="100" class="sinal" style="animation-delay:-1.8s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 113L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 113L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 113L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 113L795 125" pathLength="100" class="sinal" style="animation-delay:-1.8s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 113L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 113L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 99" pathLength="100" class="sinal" style="animation-delay:-1.4s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 128L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M712 128L795 177" pathLength="100" class="sinal" style="animation-delay:-1.4s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 143L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 143L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 143L795 73" pathLength="100" class="sinal" style="animation-delay:-1.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 143L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 143L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 143L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 143L795 151" pathLength="100" class="sinal" style="animation-delay:-1.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 143L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M712 158L795 47" pathLength="100" stroke="#633c91"/>
+<path d="M712 158L795 47" pathLength="100" class="sinal" style="animation-delay:-0.6s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 158L795 73" pathLength="100" stroke="#633c91"/>
+<path d="M712 158L795 99" pathLength="100" stroke="#633c91"/>
+<path d="M712 158L795 125" pathLength="100" stroke="#633c91"/>
+<path d="M712 158L795 125" pathLength="100" class="sinal" style="animation-delay:-0.6s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M712 158L795 151" pathLength="100" stroke="#633c91"/>
+<path d="M712 158L795 177" pathLength="100" stroke="#633c91"/>
+<path d="M795 47L878 65" pathLength="100" stroke="#633c91"/>
+<path d="M795 47L878 65" pathLength="100" class="sinal" style="animation-delay:-2.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 47L878 97" pathLength="100" stroke="#633c91"/>
+<path d="M795 47L878 129" pathLength="100" stroke="#633c91"/>
+<path d="M795 47L878 161" pathLength="100" stroke="#633c91"/>
+<path d="M795 47L878 161" pathLength="100" class="sinal" style="animation-delay:-2.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 73L878 65" pathLength="100" stroke="#633c91"/>
+<path d="M795 73L878 97" pathLength="100" stroke="#633c91"/>
+<path d="M795 73L878 129" pathLength="100" stroke="#633c91"/>
+<path d="M795 73L878 129" pathLength="100" class="sinal" style="animation-delay:-1.6s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 73L878 161" pathLength="100" stroke="#633c91"/>
+<path d="M795 99L878 65" pathLength="100" stroke="#633c91"/>
+<path d="M795 99L878 97" pathLength="100" stroke="#633c91"/>
+<path d="M795 99L878 97" pathLength="100" class="sinal" style="animation-delay:-1.2s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 99L878 129" pathLength="100" stroke="#633c91"/>
+<path d="M795 99L878 161" pathLength="100" stroke="#633c91"/>
+<path d="M795 125L878 65" pathLength="100" stroke="#633c91"/>
+<path d="M795 125L878 65" pathLength="100" class="sinal" style="animation-delay:-0.8s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 125L878 97" pathLength="100" stroke="#633c91"/>
+<path d="M795 125L878 129" pathLength="100" stroke="#633c91"/>
+<path d="M795 125L878 161" pathLength="100" stroke="#633c91"/>
+<path d="M795 125L878 161" pathLength="100" class="sinal" style="animation-delay:-0.8s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 151L878 65" pathLength="100" stroke="#633c91"/>
+<path d="M795 151L878 97" pathLength="100" stroke="#633c91"/>
+<path d="M795 151L878 129" pathLength="100" stroke="#633c91"/>
+<path d="M795 151L878 129" pathLength="100" class="sinal" style="animation-delay:-0.4s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 151L878 161" pathLength="100" stroke="#633c91"/>
+<path d="M795 177L878 65" pathLength="100" stroke="#633c91"/>
+<path d="M795 177L878 97" pathLength="100" stroke="#633c91"/>
+<path d="M795 177L878 97" pathLength="100" class="sinal" style="animation-delay:-3.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M795 177L878 129" pathLength="100" stroke="#633c91"/>
+<path d="M795 177L878 161" pathLength="100" stroke="#633c91"/>
+<path d="M878 65L954 113" pathLength="100" stroke="#633c91"/>
+<path d="M878 65L954 113" pathLength="100" class="sinal" style="animation-delay:-1.0s" stroke="#f4cbff" stroke-width="2"/>
+<path d="M878 97L954 113" pathLength="100" stroke="#633c91"/>
+<path d="M878 129L954 113" pathLength="100" stroke="#633c91"/>
+<path d="M878 161L954 113" pathLength="100" stroke="#633c91"/>
+<path d="M878 161L954 113" pathLength="100" class="sinal" style="animation-delay:-2.8s" stroke="#f4cbff" stroke-width="2"/>
+<circle cx="712" cy="68" r="4" fill="#7042ad" stroke="#d5adff"/>
+<circle cx="712" cy="83" r="4" fill="#7042ad" stroke="#d5adff"/>
+<circle cx="712" cy="98" r="4" fill="#b477ff" stroke="#d5adff"/>
+<circle cx="712" cy="113" r="4" fill="#492574" stroke="#d5adff"/>
+<circle cx="712" cy="128" r="4" fill="#efb7ff" stroke="#d5adff"/>
+<circle cx="712" cy="143" r="4" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="712" cy="158" r="4" fill="#492574" stroke="#d5adff"/>
+<circle cx="795" cy="47" r="5" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="795" cy="73" r="5" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="795" cy="99" r="5" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="795" cy="125" r="5" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="795" cy="151" r="5" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="795" cy="177" r="5" fill="#8243e9" stroke="#d5adff"/>
+<circle cx="878" cy="65" r="6" fill="#b477ff" stroke="#d5adff"/>
+<circle cx="878" cy="97" r="6" fill="#b477ff" stroke="#d5adff"/>
+<circle cx="878" cy="129" r="6" fill="#b477ff" stroke="#d5adff"/>
+<circle cx="878" cy="161" r="6" fill="#b477ff" stroke="#d5adff"/>
+<circle cx="954" cy="113" r="7" fill="#efb7ff" stroke="#d5adff"/>
+</svg>
