@@ -1,36 +1,41 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=venom&height=400&color=gradient&text=Bem%20Vindo(a)%20ao%20meu%20%20Perfil&textBg=false&fontColor=FFFF&fontAlignY=50&section=header&reversal=false&animation=fadeIn&rotate=0&stroke=0&strokeWidth=0&desc=Voltado%20a%20Dados%20e%20IA&fontSize=60" /> </p>
-
-# Alexandre Sousa
-
-**`Aspirante a Engenheiro de Inteligência Artificial`**
-
-<p align="left">
-  <a href="https://alexandre-sousa.vercel.app/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-24292f?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Acessar meu portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/alexandre-psousa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Visitar meu LinkedIn" />
-  </a>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.webp">
+    <img src="assets/banner.webp" width="100%" alt="Alexandre Sousa · Ciência de Dados e Engenharia de IA · Brasília, DF">
+  </picture>
 </p>
 
-Me chamo Alexandre Pereira de Sousa, tenho 21 anos e sou de Brasília-DF. Atualmente, sou formado em Análise e Desenvolvimento de Sistemas e estou no meu segundo semestre de Ciências de dados, sigo direcionando minha carreira para a área de Dados, com foco em Ciência de Dados e evolução para Engenharia de IA/ML. Tenho experiência com Python, SQL e bibliotecas como Pandas, NumPy e Scikit-learn, aplicando esses recursos em projetos que envolvem coleta, tratamento e análise de dados, treinamento de modelos, além da geração de insights.
+<p align="center">
+  <a href="https://alexandre-sousa.vercel.app/"><img src="assets/portfolio.svg" width="116" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/alexandre-psousa/"><img src="assets/linkedin.svg" width="116" alt="LinkedIn"></a>
+  <a href="https://alexandre-sousa.vercel.app/curriculo-alexandre-pereira.pdf"><img src="assets/curriculo.svg" width="116" alt="Currículo em PDF"></a>
+</p>
 
-Desenvolvi projetos práticos como um analisador de vagas (Job Analyzer), que realiza coleta de dados via API, processamento e análise do mercado de tecnologia, e soluções com foco em automação e integração de dados. Também possuo experiência com desenvolvimento de aplicações e consumo de APIs, o que amplia minha capacidade de atuar na construção de pipelines de dados e sistemas mais completos.
+<p>Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e atualmente curso <strong>Ciência de Dados</strong>. Estou construindo minha trajetória profissional na interseção entre <strong>Desenvolvimento de Software, Dados e Inteligência Artificial</strong>.</p>
 
-Meu objetivo é atuar na construção de soluções baseadas em dados e inteligência artificial, evoluindo para funções de Engenharia de IA, com foco em desenvolvimento de pipelines, integração de modelos em produção e construção de sistemas escaláveis. Busco constantemente aprofundar meus conhecimentos em machine learning, MLOps, cloud computing e arquitetura de dados, visando gerar impacto real por meio de soluções inteligentes.
+<p>Como residente em Inteligência Artificial no <strong>Instituto de Pesquisas Eldorado</strong>, venho aprofundando meus conhecimentos em Python, Machine Learning, Deep Learning, modelos de linguagem (LLMs) e IA Generativa, aliando fundamentos teóricos à resolução de problemas reais por meio da metodologia Challenge Based Learning (CBL).</p>
 
----
+<h2>Projetos em destaque</h2>
 
-### 🛠️ Linguagens e Tecnologias
+<p align="center">
+  <a href="https://bsbora-demo.wittytree-5ccf34a7.northcentralus.azurecontainerapps.io/"><img src="assets/bsbora.svg" width="382" alt="BsBora · Abrir a demonstração do planejador de passeios no Distrito Federal"></a>
+  <a href="https://confere-ai-chi.vercel.app/"><img src="assets/confereai.svg" width="382" alt="ConfereAI · Abrir a demonstração da análise de notícias com evidências e nove critérios de confiança"></a>
+  <br>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7456010639371583488/"><img src="assets/pipeline.svg" width="382" alt="Data Insights Pipeline · Ver a apresentação no LinkedIn sobre coleta de dados por API e geração de relatórios com IA"></a>
+  <a href="https://github.com/aleesousa/Triagem-TI"><img src="assets/triagem.svg" width="382" alt="Triagem-TI · Ver no GitHub o projeto em desenvolvimento para classificar e priorizar chamados pelo texto"></a>
+</p>
 
-<p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python&amp;theme=dark" width="48" height="48" alt="Python" title="Python" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql&amp;theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql&amp;theme=dark" width="48" height="48" alt="MySQL" title="MySQL" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=r&amp;theme=dark" width="48" height="48" alt="R" title="R" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter&amp;theme=dark" width="48" height="48" alt="Jupyter" title="Jupyter" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=anaconda&amp;theme=dark" width="48" height="48" alt="Anaconda" title="Anaconda" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" title="React" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=typescript&amp;theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" />&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=javascript&amp;theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />
+<h2>Tecnologias</h2>
+
+<ul>
+  <li><strong>Linguagens e dados:</strong> Python, SQL, Pandas, NumPy.</li>
+  <li><strong>Machine Learning e Deep Learning:</strong> Scikit-learn, PyTorch, TensorFlow, Keras, XGBoost/LightGBM.</li>
+  <li><strong>LLMs e aplicações de IA:</strong> APIs de modelos (OpenAI, Anthropic, Gemini), LangChain, RAG (busca aumentada por recuperação), embeddings, fine-tuning, avaliação de modelos.</li>
+  <li><strong>MLOps e nuvem:</strong> Docker, Git, FastAPI, MLflow, AWS / Azure.</li>
+</ul>
+
+<h2>Atividade no GitHub</h2>
+
+<p align="center">
+  <a href="https://github.com/aleesousa?tab=overview"><img src="assets/atividade.svg" width="100%" alt="Calendário de contribuições de @aleesousa nas últimas 52 semanas, conectado a uma rede neural animada"></a>
 </p>
