@@ -2,10 +2,15 @@
 <title>Contribuições de 21/12/2025 a 16/12/2026</title>
 <style>
   text{font:16px Arial,sans-serif;fill:#e1caff}
-  .sinal{stroke-dasharray:5 95;animation:fluxo 3s linear infinite}
-  @keyframes fluxo{to{stroke-dashoffset:-100}}
-  @media (prefers-reduced-motion:reduce){.sinal{animation:none;display:none}}
 </style>
+<defs>
+  <linearGradient id="onda">
+    <stop stop-color="#c689ff" stop-opacity="0"/>
+    <stop offset=".8" stop-color="#dfbfff" stop-opacity=".38"/>
+    <stop offset=".9" stop-color="#fff" stop-opacity=".72"/>
+    <stop offset="1" stop-color="#f8dfff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
 <rect width="1000" height="192" rx="18" fill="#2f0e58"/>
 <text x="28" y="34">21/12/2025 — 16/12/2026</text>
 <text x="498" y="34">Menos</text><text x="652" y="34">Mais</text>
@@ -14,6 +19,7 @@
 <rect x="592" y="21" width="13" height="13" rx="3" fill="#8243e9"/>
 <rect x="609" y="21" width="13" height="13" rx="3" fill="#b477ff"/>
 <rect x="626" y="21" width="13" height="13" rx="3" fill="#efb7ff"/>
+<g id="calendario">
 <rect x="28" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
 <rect x="28" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
 <rect x="28" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
@@ -374,101 +380,108 @@
 <rect x="691" y="62" width="11" height="12" rx="2.5" fill="#492574"/>
 <rect x="691" y="77" width="11" height="12" rx="2.5" fill="#492574"/>
 <rect x="691" y="92" width="11" height="12" rx="2.5" fill="#492574"/>
-<rect x="691" y="107" width="11" height="12" rx="2.5" fill="#492574"/>
-<path d="M712 68L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 68L795 47" pathLength="100" class="sinal" style="animation-delay:-3.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 68L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 68L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 68L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 68L795 125" pathLength="100" class="sinal" style="animation-delay:-3.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 68L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 68L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 99" pathLength="100" class="sinal" style="animation-delay:-2.6s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 83L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M712 83L795 177" pathLength="100" class="sinal" style="animation-delay:-2.6s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 98L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 98L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 98L795 73" pathLength="100" class="sinal" style="animation-delay:-2.2s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 98L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 98L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 98L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 98L795 151" pathLength="100" class="sinal" style="animation-delay:-2.2s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 98L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M712 113L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 113L795 47" pathLength="100" class="sinal" style="animation-delay:-1.8s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 113L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 113L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 113L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 113L795 125" pathLength="100" class="sinal" style="animation-delay:-1.8s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 113L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 113L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 99" pathLength="100" class="sinal" style="animation-delay:-1.4s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 128L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M712 128L795 177" pathLength="100" class="sinal" style="animation-delay:-1.4s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 143L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 143L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 143L795 73" pathLength="100" class="sinal" style="animation-delay:-1.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 143L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 143L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 143L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 143L795 151" pathLength="100" class="sinal" style="animation-delay:-1.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 143L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M712 158L795 47" pathLength="100" stroke="#633c91"/>
-<path d="M712 158L795 47" pathLength="100" class="sinal" style="animation-delay:-0.6s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 158L795 73" pathLength="100" stroke="#633c91"/>
-<path d="M712 158L795 99" pathLength="100" stroke="#633c91"/>
-<path d="M712 158L795 125" pathLength="100" stroke="#633c91"/>
-<path d="M712 158L795 125" pathLength="100" class="sinal" style="animation-delay:-0.6s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M712 158L795 151" pathLength="100" stroke="#633c91"/>
-<path d="M712 158L795 177" pathLength="100" stroke="#633c91"/>
-<path d="M795 47L878 65" pathLength="100" stroke="#633c91"/>
-<path d="M795 47L878 65" pathLength="100" class="sinal" style="animation-delay:-2.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 47L878 97" pathLength="100" stroke="#633c91"/>
-<path d="M795 47L878 129" pathLength="100" stroke="#633c91"/>
-<path d="M795 47L878 161" pathLength="100" stroke="#633c91"/>
-<path d="M795 47L878 161" pathLength="100" class="sinal" style="animation-delay:-2.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 73L878 65" pathLength="100" stroke="#633c91"/>
-<path d="M795 73L878 97" pathLength="100" stroke="#633c91"/>
-<path d="M795 73L878 129" pathLength="100" stroke="#633c91"/>
-<path d="M795 73L878 129" pathLength="100" class="sinal" style="animation-delay:-1.6s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 73L878 161" pathLength="100" stroke="#633c91"/>
-<path d="M795 99L878 65" pathLength="100" stroke="#633c91"/>
-<path d="M795 99L878 97" pathLength="100" stroke="#633c91"/>
-<path d="M795 99L878 97" pathLength="100" class="sinal" style="animation-delay:-1.2s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 99L878 129" pathLength="100" stroke="#633c91"/>
-<path d="M795 99L878 161" pathLength="100" stroke="#633c91"/>
-<path d="M795 125L878 65" pathLength="100" stroke="#633c91"/>
-<path d="M795 125L878 65" pathLength="100" class="sinal" style="animation-delay:-0.8s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 125L878 97" pathLength="100" stroke="#633c91"/>
-<path d="M795 125L878 129" pathLength="100" stroke="#633c91"/>
-<path d="M795 125L878 161" pathLength="100" stroke="#633c91"/>
-<path d="M795 125L878 161" pathLength="100" class="sinal" style="animation-delay:-0.8s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 151L878 65" pathLength="100" stroke="#633c91"/>
-<path d="M795 151L878 97" pathLength="100" stroke="#633c91"/>
-<path d="M795 151L878 129" pathLength="100" stroke="#633c91"/>
-<path d="M795 151L878 129" pathLength="100" class="sinal" style="animation-delay:-0.4s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 151L878 161" pathLength="100" stroke="#633c91"/>
-<path d="M795 177L878 65" pathLength="100" stroke="#633c91"/>
-<path d="M795 177L878 97" pathLength="100" stroke="#633c91"/>
-<path d="M795 177L878 97" pathLength="100" class="sinal" style="animation-delay:-3.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M795 177L878 129" pathLength="100" stroke="#633c91"/>
-<path d="M795 177L878 161" pathLength="100" stroke="#633c91"/>
-<path d="M878 65L954 113" pathLength="100" stroke="#633c91"/>
-<path d="M878 65L954 113" pathLength="100" class="sinal" style="animation-delay:-1.0s" stroke="#f4cbff" stroke-width="2"/>
-<path d="M878 97L954 113" pathLength="100" stroke="#633c91"/>
-<path d="M878 129L954 113" pathLength="100" stroke="#633c91"/>
-<path d="M878 161L954 113" pathLength="100" stroke="#633c91"/>
-<path d="M878 161L954 113" pathLength="100" class="sinal" style="animation-delay:-2.8s" stroke="#f4cbff" stroke-width="2"/>
+<rect x="691" y="107" width="11" height="12" rx="2.5" fill="#7042ad"/>
+</g>
+<mask id="dias" style="mask-type:alpha"><use href="#calendario"/></mask>
+<g mask="url(#dias)">
+  <rect x="-102" y="62" width="130" height="102" fill="url(#onda)">
+    <animate attributeName="x" values="-102;704;704" keyTimes="0;.82;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<path d="M712 68L795 47" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 68L795 47" begin="-2.00s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 68L795 73" stroke="#8753bc"/>
+<path d="M712 68L795 99" stroke="#8753bc"/>
+<path d="M712 68L795 125" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 68L795 125" begin="-1.64s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 68L795 151" stroke="#8753bc"/>
+<path d="M712 68L795 177" stroke="#8753bc"/>
+<path d="M712 83L795 47" stroke="#8753bc"/>
+<path d="M712 83L795 73" stroke="#8753bc"/>
+<path d="M712 83L795 99" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 83L795 99" begin="-1.49s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 83L795 125" stroke="#8753bc"/>
+<path d="M712 83L795 151" stroke="#8753bc"/>
+<path d="M712 83L795 177" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 83L795 177" begin="-1.13s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 98L795 47" stroke="#8753bc"/>
+<path d="M712 98L795 73" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 98L795 73" begin="-1.34s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 98L795 99" stroke="#8753bc"/>
+<path d="M712 98L795 125" stroke="#8753bc"/>
+<path d="M712 98L795 151" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 98L795 151" begin="-0.98s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 98L795 177" stroke="#8753bc"/>
+<path d="M712 113L795 47" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 113L795 47" begin="-1.19s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 113L795 73" stroke="#8753bc"/>
+<path d="M712 113L795 99" stroke="#8753bc"/>
+<path d="M712 113L795 125" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 113L795 125" begin="-0.83s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 113L795 151" stroke="#8753bc"/>
+<path d="M712 113L795 177" stroke="#8753bc"/>
+<path d="M712 128L795 47" stroke="#8753bc"/>
+<path d="M712 128L795 73" stroke="#8753bc"/>
+<path d="M712 128L795 99" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 128L795 99" begin="-0.68s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 128L795 125" stroke="#8753bc"/>
+<path d="M712 128L795 151" stroke="#8753bc"/>
+<path d="M712 128L795 177" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 128L795 177" begin="-0.32s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 143L795 47" stroke="#8753bc"/>
+<path d="M712 143L795 73" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 143L795 73" begin="-0.53s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 143L795 99" stroke="#8753bc"/>
+<path d="M712 143L795 125" stroke="#8753bc"/>
+<path d="M712 143L795 151" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 143L795 151" begin="-0.17s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 143L795 177" stroke="#8753bc"/>
+<path d="M712 158L795 47" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 158L795 47" begin="-0.38s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 158L795 73" stroke="#8753bc"/>
+<path d="M712 158L795 99" stroke="#8753bc"/>
+<path d="M712 158L795 125" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M712 158L795 125" begin="-0.02s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M712 158L795 151" stroke="#8753bc"/>
+<path d="M712 158L795 177" stroke="#8753bc"/>
+<path d="M795 47L878 65" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 47L878 65" begin="-1.50s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 47L878 97" stroke="#8753bc"/>
+<path d="M795 47L878 129" stroke="#8753bc"/>
+<path d="M795 47L878 161" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 47L878 161" begin="-1.14s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 73L878 65" stroke="#8753bc"/>
+<path d="M795 73L878 97" stroke="#8753bc"/>
+<path d="M795 73L878 129" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 73L878 129" begin="-0.99s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 73L878 161" stroke="#8753bc"/>
+<path d="M795 99L878 65" stroke="#8753bc"/>
+<path d="M795 99L878 97" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 99L878 97" begin="-0.84s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 99L878 129" stroke="#8753bc"/>
+<path d="M795 99L878 161" stroke="#8753bc"/>
+<path d="M795 125L878 65" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 125L878 65" begin="-0.69s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 125L878 97" stroke="#8753bc"/>
+<path d="M795 125L878 129" stroke="#8753bc"/>
+<path d="M795 125L878 161" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 125L878 161" begin="-0.33s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 151L878 65" stroke="#8753bc"/>
+<path d="M795 151L878 97" stroke="#8753bc"/>
+<path d="M795 151L878 129" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 151L878 129" begin="-0.18s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 151L878 161" stroke="#8753bc"/>
+<path d="M795 177L878 65" stroke="#8753bc"/>
+<path d="M795 177L878 97" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M795 177L878 97" begin="-0.03s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M795 177L878 129" stroke="#8753bc"/>
+<path d="M795 177L878 161" stroke="#8753bc"/>
+<path d="M878 65L954 113" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M878 65L954 113" begin="-1.00s" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M878 97L954 113" stroke="#8753bc"/>
+<path d="M878 129L954 113" stroke="#8753bc"/>
+<path d="M878 161L954 113" stroke="#8753bc"/>
+<circle r="3" fill="#f9e4ff"><animateMotion path="M878 161L954 113" begin="-0.19s" dur="2s" repeatCount="indefinite"/></circle>
 <circle cx="712" cy="68" r="4" fill="#7042ad" stroke="#d5adff"/>
 <circle cx="712" cy="83" r="4" fill="#7042ad" stroke="#d5adff"/>
 <circle cx="712" cy="98" r="4" fill="#b477ff" stroke="#d5adff"/>
@@ -487,4 +500,8 @@
 <circle cx="878" cy="129" r="6" fill="#b477ff" stroke="#d5adff"/>
 <circle cx="878" cy="161" r="6" fill="#b477ff" stroke="#d5adff"/>
 <circle cx="954" cy="113" r="7" fill="#efb7ff" stroke="#d5adff"/>
+<circle cx="954" cy="113" r="7" stroke="#f2ccff" stroke-width="2" fill="none">
+  <animate attributeName="r" values="7;22" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite"/>
+</circle>
 </svg>
