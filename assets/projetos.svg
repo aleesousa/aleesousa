@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="245" height="32" viewBox="0 0 245 32">
+<title>Projetos em destaque</title>
+<style>
+  text{font:600 23px 'Segoe UI',Arial,sans-serif;letter-spacing:-.45px;fill:#A78BFA}
+  @media (prefers-color-scheme:light){text{fill:#312E81}}
+</style>
+<text x="0" y="24">Projetos em destaque</text>
+</svg>

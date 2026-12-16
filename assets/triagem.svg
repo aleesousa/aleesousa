@@ -2,53 +2,53 @@
 <title>Triagem-TI</title>
 <defs>
   <radialGradient id="surface" cx=".5" cy=".44" r=".73">
-    <stop stop-color="#452868"/><stop offset=".73" stop-color="#241434"/><stop offset="1" stop-color="#190e28"/>
+    <stop stop-color="#735BCF"/><stop offset=".27" stop-color="#5145AD"/><stop offset=".57" stop-color="#312E81"/><stop offset=".75" stop-color="#312E81"/><stop offset="1" stop-color="#0D1117"/>
   </radialGradient>
   <linearGradient id="rim" x2=".85" y2="1">
-    <stop stop-color="#f3e1ff"/><stop offset=".55" stop-color="#cba1ff"/><stop offset="1" stop-color="#9967d4"/>
+    <stop stop-color="#F4EFFF"/><stop offset=".55" stop-color="#A78BFA"/><stop offset="1" stop-color="#665AB8"/>
   </linearGradient>
   <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
-    <path d="M0 35V0H35" fill="none" stroke="#ead1ff" stroke-opacity=".09"/>
+    <path d="M0 35V0H35" fill="none" stroke="#A78BFA" stroke-opacity=".09"/>
   </pattern>
   <style>
     text{font-family:Arial,sans-serif}
-    .name{fill:#faf7ff}
-    .body{fill:#d3c9e4}
-    .meta{fill:#bfb0d6}
-    .tag{stroke:#604b77;fill:none}
-    .link{color:#dbbaff;fill:currentColor}
+    .name{fill:#F1F6FA}
+    .body{fill:#D4D7E5}
+    .meta{fill:#B9B8D1}
+    .tag{stroke:#A78BFA;fill:#A78BFA} .tag + text{fill:#0D1117;font-weight:600}
+    .link{color:#A78BFA;fill:currentColor}
     @media (prefers-color-scheme:light){
-      .name,.link{color:#2f0e58;fill:#2f0e58}
-      .body{fill:#3b2950}
-      .meta{fill:#69448a}
-      .tag{stroke:#bca6d2}
+      .name,.link{color:#312E81;fill:#312E81}
+      .body{fill:#283358}
+      .meta{fill:#474679}
+      .tag{stroke:#8974d5}
     }
   </style>
 </defs>
-<rect x="5" y="1" width="400" height="250" fill="url(#surface)" stroke="#58357b"/>
+<rect x="5" y="1" width="400" height="250" fill="url(#surface)" stroke="#58559B"/>
 <rect x="5" y="1" width="400" height="250" fill="url(#grid)"/>
-<text x="27" y="31" fill="#e0c5ff" font-size="10" letter-spacing="1.65">IA / SUPORTE TÉCNICO</text>
-<g fill="none" stroke="#d7b6ff" stroke-width="1.5">
+<text x="27" y="31" fill="#E1D8FF" font-size="10" letter-spacing="1.65">IA / SUPORTE TÉCNICO</text>
+<g fill="none" stroke="#D2C4FF" stroke-width="1.5">
   <path d="M118 117h144M204 117q18 0 18-17V83q0-18 18-18h22M204 117q18 0 18 17v17q0 18 18 18h22"/>
-  <rect x="44" y="73" width="89" height="77" rx="10" fill="#281543"/>
+  <rect x="44" y="73" width="89" height="77" rx="10" fill="#0D1117"/>
   <path d="M59 94h39M59 105h57M59 116h46M59 127h29" stroke-width="3" opacity=".8"/>
-  <rect transform="rotate(45 188 117)" x="165" y="94" width="46" height="46" rx="9" fill="#cba3ff"/>
-  <path d="M176 110h24l-9 10v6l-6 3v-9z" stroke="#331751" stroke-linejoin="round"/>
+  <rect transform="rotate(45 188 117)" x="165" y="94" width="46" height="46" rx="9" fill="#A78BFA"/>
+  <path d="M176 110h24l-9 10v6l-6 3v-9z" stroke="#0D1117" stroke-linejoin="round"/>
 </g>
-<g transform="translate(262 48)"><rect width="104" height="34" fill="#281543" stroke="#9e7bc9" rx="7"/><circle cx="17" cy="17" r="4" fill="#ffa1bf"/><text x="32" y="21" fill="#efdcff" font-size="11" letter-spacing="1.3">ALTA</text></g>
-<g transform="translate(262 100)"><rect width="104" height="34" fill="#281543" stroke="#9e7bc9" rx="7"/><circle cx="17" cy="17" r="4" fill="#ffda9e"/><text x="32" y="21" fill="#efdcff" font-size="11" letter-spacing="1.3">MÉDIA</text></g>
-<g transform="translate(262 152)"><rect width="104" height="34" fill="#281543" stroke="#9e7bc9" rx="7"/><circle cx="17" cy="17" r="4" fill="#a0ead7"/><text x="32" y="21" fill="#efdcff" font-size="11" letter-spacing="1.3">BAIXA</text></g>
-<text x="26" y="225" font-size="28" letter-spacing="-1.3" fill="#fff">triagem<tspan fill="#ce9fff">.ti</tspan></text>
-<circle cx="365" cy="215" r="17" fill="none" stroke="#ffffff59"/>
-<path d="M359 221l12-12m-10 0h10v10" fill="none" stroke="#fff" stroke-width="1.6"/>
+<g transform="translate(262 48)"><rect width="104" height="34" fill="#0D1117" stroke="#8881CF" rx="7"/><circle cx="17" cy="17" r="4" fill="#EBDFFF"/><text x="32" y="21" fill="#E1D8FF" font-size="11" letter-spacing="1.3">ALTA</text></g>
+<g transform="translate(262 100)"><rect width="104" height="34" fill="#0D1117" stroke="#8881CF" rx="7"/><circle cx="17" cy="17" r="4" fill="#B39BFB"/><text x="32" y="21" fill="#E1D8FF" font-size="11" letter-spacing="1.3">MÉDIA</text></g>
+<g transform="translate(262 152)"><rect width="104" height="34" fill="#0D1117" stroke="#8881CF" rx="7"/><circle cx="17" cy="17" r="4" fill="#887BC7"/><text x="32" y="21" fill="#E1D8FF" font-size="11" letter-spacing="1.3">BAIXA</text></g>
+<text x="26" y="225" font-size="28" letter-spacing="-1.3" fill="#fff">triagem<tspan fill="#A78BFA">.ti</tspan></text>
+<circle cx="365" cy="215" r="17" fill="#A78BFA" stroke="#A78BFA"/>
+<path d="M359 221l12-12m-10 0h10v10" fill="none" stroke="#0D1117" stroke-width="1.6"/>
 <g class="meta" font-size="10.5" letter-spacing=".65">
   <text x="5" y="280">04 / LINGUAGEM NATURAL</text><text x="405" y="280" text-anchor="end">EM DESENVOLVIMENTO</text>
 </g>
 <text class="name" x="5" y="320" font-size="26" letter-spacing="-.7">Triagem-TI</text>
 <text class="body" x="5" y="354" font-size="16">Estudo como usar o texto de um chamado de TI<tspan x="5" dy="24">para sugerir sua categoria e prioridade.</tspan></text>
-<g transform="translate(5 398)"><rect class="tag" width="67.4" height="29"/><text x="33.7" y="19" text-anchor="middle" class="name" font-size="13">Python</text></g>
-<g transform="translate(80 398)"><rect class="tag" width="67.4" height="29"/><text x="33.7" y="19" text-anchor="middle" class="name" font-size="13">TF-IDF</text></g>
-<g transform="translate(156 398)"><rect class="tag" width="111.8" height="29"/><text x="55.9" y="19" text-anchor="middle" class="name" font-size="13">scikit-learn</text></g>
+<g transform="translate(5 398)"><rect class="tag" rx="5" width="67.4" height="29"/><text x="33.7" y="19" text-anchor="middle" class="name" font-size="13">Python</text></g>
+<g transform="translate(80 398)"><rect class="tag" rx="5" width="67.4" height="29"/><text x="33.7" y="19" text-anchor="middle" class="name" font-size="13">TF-IDF</text></g>
+<g transform="translate(156 398)"><rect class="tag" rx="5" width="111.8" height="29"/><text x="55.9" y="19" text-anchor="middle" class="name" font-size="13">scikit-learn</text></g>
 <g class="link">
   <text x="5" y="464" font-size="15">Ver código no GitHub</text>
   <path d="M158 463l11-11m-10 0h10v10" fill="none" stroke="currentColor" stroke-width="1.6"/>

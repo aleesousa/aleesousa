@@ -12,7 +12,7 @@
 
 <p>Como residente em Inteligência Artificial no <strong>Instituto de Pesquisas Eldorado</strong>, venho aprofundando meus conhecimentos em Python, Machine Learning, Deep Learning, modelos de linguagem (LLMs) e IA Generativa, aliando fundamentos teóricos à resolução de problemas reais por meio da metodologia Challenge Based Learning (CBL).</p>
 
-<h2>Projetos em destaque</h2>
+<h2><img src="assets/projetos.svg" alt="Projetos em destaque" height="32"></h2>
 
 <p align="center">
   <a href="https://bsbora-demo.wittytree-5ccf34a7.northcentralus.azurecontainerapps.io/"><img src="assets/bsbora.svg" width="382" alt="BsBora · Abrir a demonstração do planejador de passeios no Distrito Federal"></a>
@@ -22,7 +22,7 @@
   <a href="https://github.com/aleesousa/Triagem-TI"><img src="assets/triagem.svg" width="382" alt="Triagem-TI · Ver no GitHub o projeto em desenvolvimento para classificar e priorizar chamados pelo texto"></a>
 </p>
 
-<h2>Tecnologias</h2>
+<h2><img src="assets/tecnologias.svg" alt="Tecnologias" height="32"></h2>
 
 <ul>
   <li><strong>Linguagens e dados:</strong> Python, SQL, Pandas, NumPy.</li>
@@ -31,7 +31,7 @@
   <li><strong>MLOps e nuvem:</strong> Docker, Git, FastAPI, MLflow, AWS / Azure.</li>
 </ul>
 
-<h2>Atividade no GitHub</h2>
+<h2><img src="assets/github.svg" alt="Atividade no GitHub" height="32"></h2>
 
 <p align="center">
   <a href="https://github.com/aleesousa?tab=overview"><img src="assets/atividade.svg" width="100%" alt="Calendário de contribuições de @aleesousa nas últimas 52 semanas, conectado a uma rede neural animada"></a>
