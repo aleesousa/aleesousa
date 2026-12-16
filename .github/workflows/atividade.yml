@@ -1,9 +1,14 @@
-name: Atualizar calendário de contribuições
+name: Atualizar circuito de contribuições
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/atividade.py
+      - .github/workflows/atividade.yml
   schedule:
-    - cron: "17 7 * * 1"
+    - cron: "17 7 * * *"  # 04h17 em Brasília
 
 permissions:
   contents: write
@@ -15,12 +20,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/atividade.py
-      - name: Salvar somente o calendário
+      - name: Gerar circuito a partir das contribuições públicas
+        run: python3 scripts/atividade.py
+      - name: Salvar o circuito se houver mudanças
         run: |
           git add assets/atividade.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Atualiza calendário de contribuições"
+          git commit -m "Atualiza circuito de contribuições"
           git push origin HEAD:main
