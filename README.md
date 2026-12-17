@@ -15,11 +15,11 @@
 <h2><img src="assets/projetos.svg" alt="Projetos em destaque" height="32"></h2>
 
 <p align="center">
-  <a href="https://bsbora-demo.wittytree-5ccf34a7.northcentralus.azurecontainerapps.io/"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/5e4d9f331b9b28714affce1725596b772ac74112/assets/bsbora.svg" width="382" alt="BsBora · Abrir a demonstração do planejador de passeios no Distrito Federal"></a>
-  <a href="https://confere-ai-chi.vercel.app/"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/5e4d9f331b9b28714affce1725596b772ac74112/assets/confereai.svg" width="382" alt="ConfereAI · Abrir a demonstração da análise de notícias com evidências e nove critérios de confiança"></a>
+  <a href="https://bsbora-demo.wittytree-5ccf34a7.northcentralus.azurecontainerapps.io/"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/a005f717e203c822283ad5684ca3964598b32107/assets/bsbora.svg" width="382" alt="BsBora · Abrir a demonstração do planejador de passeios no Distrito Federal"></a>
+  <a href="https://confere-ai-chi.vercel.app/"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/a005f717e203c822283ad5684ca3964598b32107/assets/confereai.svg" width="382" alt="ConfereAI · Abrir a demonstração da análise de notícias com evidências e nove critérios de confiança"></a>
   <br>
-  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7456010639371583488/"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/5e4d9f331b9b28714affce1725596b772ac74112/assets/pipeline.svg" width="382" alt="Data Insights Pipeline · Ver a apresentação no LinkedIn sobre coleta de dados por API e geração de relatórios com IA"></a>
-  <a href="https://github.com/aleesousa/Triagem-TI"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/5e4d9f331b9b28714affce1725596b772ac74112/assets/triagem.svg" width="382" alt="Triagem-TI · Ver no GitHub o projeto em desenvolvimento para classificar e priorizar chamados pelo texto"></a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7456010639371583488/"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/a005f717e203c822283ad5684ca3964598b32107/assets/pipeline.svg" width="382" alt="Data Insights Pipeline · Ver a apresentação no LinkedIn sobre coleta de dados por API e geração de relatórios com IA"></a>
+  <a href="https://github.com/aleesousa/Triagem-TI"><img src="https://raw.githubusercontent.com/aleesousa/aleesousa/a005f717e203c822283ad5684ca3964598b32107/assets/triagem.svg" width="382" alt="Triagem-TI · Ver no GitHub o projeto em desenvolvimento para classificar e priorizar chamados pelo texto"></a>
 </p>
 
 <h2><img src="assets/tecnologias.svg" alt="Tecnologias" height="32"></h2>
