@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="243" height="32" viewBox="0 0 243 32">
 <title>Atividade no GitHub</title>
 <style>
-  text{font:600 23px 'Segoe UI',Arial,sans-serif;letter-spacing:-.45px;fill:#A78BFA}
-  @media (prefers-color-scheme:light){text{fill:#312E81}}
+  text{font:600 23px 'Segoe UI',Arial,sans-serif;letter-spacing:-.45px;fill:#fff;stroke:#0D1117;stroke-width:2.5px;stroke-linejoin:round;paint-order:stroke}
 </style>
-<text x="0" y="24">Atividade no GitHub</text>
+<text x="2" y="24">Atividade no GitHub</text>
 </svg>

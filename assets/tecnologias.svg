@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="155" height="32" viewBox="0 0 155 32">
 <title>Tecnologias</title>
 <style>
-  text{font:600 23px 'Segoe UI',Arial,sans-serif;letter-spacing:-.45px;fill:#A78BFA}
-  @media (prefers-color-scheme:light){text{fill:#312E81}}
+  text{font:600 23px 'Segoe UI',Arial,sans-serif;letter-spacing:-.45px;fill:#fff;stroke:#0D1117;stroke-width:2.5px;stroke-linejoin:round;paint-order:stroke}
 </style>
-<text x="0" y="24">Tecnologias</text>
+<text x="2" y="24">Tecnologias</text>
 </svg>
