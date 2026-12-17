@@ -34,7 +34,7 @@
   <circle cx="117" cy="109" r="3"/><circle cx="258" cy="109" r="3"/>
   <g font-size="10" letter-spacing="1.4"><text x="64" y="170">COLETAR</text><text x="205" y="170">PROCESSAR</text><text x="346" y="170">ANALISAR</text></g>
 </g>
-<text x="26" y="225" font-size="28" letter-spacing="-1.3" fill="#fff">data <tspan fill="#BCA5FF">→</tspan> insights</text>
+<text x="26" y="225" font-size="28" letter-spacing="-1.3" fill="#fff">data → insights</text>
 <circle cx="365" cy="215" r="17" fill="#A78BFA" stroke="#A78BFA"/>
 <path d="M359 221l12-12m-10 0h10v10" fill="none" stroke="#0D1117" stroke-width="1.6"/>
 <g transform="translate(14 0)">
