@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="assets/banner-static.webp" title="Abrir versão estática"><img src="assets/banner.webp" width="100%" alt="Alexandre Sousa · Ciência de Dados e Engenharia de IA · Brasília, DF"></a>
+  <a href="assets/overview-static.webp" title="Abrir versão estática"><img src="assets/overview.webp" width="100%" alt="Alexandre Sousa · Ciência de Dados e Engenharia de IA · Brasília, DF"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,8 @@ Este repositório é o README de perfil do GitHub. Tudo o que aparece acima é H
 | Arquivo | Função |
 | --- | --- |
 | [`README.md`](README.md) | Conteúdo da página de perfil. |
-| [`assets/`](assets/) | Banner (`banner.webp`, com versão estática), botões, títulos das seções e cards dos projetos em SVG. |
+| [`assets/`](assets/) | Abertura animada (`overview.webp`, com versão estática `overview-static.webp`), botões, títulos das seções e cards dos projetos em SVG. |
+| [`scripts/overview.py`](scripts/overview.py) | Gera `assets/overview.webp` a partir do GIF de abertura: corta a faixa de legenda, troca o painel final pelo nome montado por raios e segura o último quadro. Rode `python scripts/overview.py caminho/do/gif`. |
 | [`scripts/atividade.py`](scripts/atividade.py) | Lê o calendário público de contribuições e desenha `assets/atividade.svg`, o circuito animado. Usa apenas a biblioteca padrão do Python. |
 | [`.github/workflows/atividade.yml`](.github/workflows/atividade.yml) | Roda o script todo dia às 04h17 (Brasília), em pushes que alteram o script e sob demanda, e faz commit do SVG só quando ele muda. |
 
