@@ -36,3 +36,33 @@
 <p align="center">
   <a href="https://github.com/aleesousa?tab=overview"><img src="assets/atividade.svg" width="100%" alt="Circuito de contribuições de @aleesousa nas últimas 52 semanas. Os dias ativos enviam pulsos ao processador AS."></a>
 </p>
+
+<details>
+<summary><sub>Como este perfil funciona</sub></summary>
+
+<br>
+
+Este repositório é o README de perfil do GitHub. Tudo o que aparece acima é HTML simples com imagens da pasta [`assets/`](assets/).
+
+| Arquivo | Função |
+| --- | --- |
+| [`README.md`](README.md) | Conteúdo da página de perfil. |
+| [`assets/`](assets/) | Banner (`banner.webp`, com versão estática), botões, títulos das seções e cards dos projetos em SVG. |
+| [`scripts/atividade.py`](scripts/atividade.py) | Lê o calendário público de contribuições e desenha `assets/atividade.svg`, o circuito animado. Usa apenas a biblioteca padrão do Python. |
+| [`.github/workflows/atividade.yml`](.github/workflows/atividade.yml) | Roda o script todo dia às 04h17 (Brasília), em pushes que alteram o script e sob demanda, e faz commit do SVG só quando ele muda. |
+
+**Gerar o circuito localmente**
+
+```bash
+python3 scripts/atividade.py
+```
+
+Se o calendário vier incompleto ou com lacunas, o script para com erro e mantém o SVG anterior.
+
+**Atualizar a página**
+
+- Novo projeto: crie um card SVG em `assets/` e adicione um `<a><img></a>` na seção de projetos com um `alt` descritivo.
+- Nova tecnologia: edite a lista da seção de tecnologias.
+- Para rodar a atualização do circuito na hora: **Actions → Atualizar circuito de contribuições → Run workflow**.
+
+</details>
