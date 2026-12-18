@@ -40,7 +40,7 @@
 <path d="M4 250H400" stroke="#0D1117" stroke-width="4"/>
 <g transform="translate(14 0)">
   <g class="meta" font-size="10.5" letter-spacing=".65">
-    <text x="5" y="280">IA APLICADA / TURISMO</text><text x="377" y="280" text-anchor="end" fill="#FFC72C">EM EQUIPE</text>
+    <text x="5" y="280">IA / RAG / PLN</text><text x="377" y="280" text-anchor="end" fill="#FFC72C">EM EQUIPE</text>
   </g>
   <text class="name" x="5" y="320" font-size="26" letter-spacing="-.7">BsBora</text>
   <text class="body" x="5" y="354" font-size="16">Sugere passeios no DF conforme seus interesses,<tspan x="5" dy="24">dias livres e orçamento, incluindo o transporte.</tspan></text>

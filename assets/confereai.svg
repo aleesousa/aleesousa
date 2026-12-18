@@ -41,7 +41,7 @@
 <path d="M4 250H400" stroke="#0D1117" stroke-width="4"/>
 <g transform="translate(14 0)">
   <g class="meta" font-size="10.5" letter-spacing=".65">
-    <text x="5" y="280">IA / RAG / AGENTES</text><text x="377" y="280" text-anchor="end" fill="#FFC72C">EM EQUIPE</text>
+    <text x="5" y="280">IA / AGENTES / ML</text><text x="377" y="280" text-anchor="end" fill="#FFC72C">EM EQUIPE</text>
   </g>
   <text class="name" x="5" y="320" font-size="26" letter-spacing="-.7">ConfereAI</text>
   <text class="body" x="5" y="354" font-size="16">Assistente de IA que checa notícias: busca fontes,<tspan x="5" dy="24">reúne evidências e avalia 9 critérios de confiança.</tspan></text>
