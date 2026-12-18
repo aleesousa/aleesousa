@@ -48,7 +48,7 @@ FOLGA = 3                           # distância mínima entre letras vizinhas (
 # para manter o alinhamento vertical original.
 FILEIRAS = [15, 160, 300]
 RECORTES = {
-    "A": ((60, 140), None, 0),
+    "A": ((90, 60), [(62, 20), (150, 20), (150, 170), (40, 170), (60, 128), (62, 122)], 0),
     "D": ((290, 100), [(262, 18), (334, 18), (338, 160), (266, 160)], 0),
     "E": ((360, 120), [(334, 18), (392, 18), (400, 160), (338, 160)], 0),
     "L": ((180, 200), [(160, 160), (215, 160), (216, 296), (168, 296)], 1),
@@ -153,11 +153,14 @@ def descarga(x0, y0, x1, y1, desvio, ramos=2, nivel=0):
 
 
 ESP = {0: (9, 3, 1.4), 1: (6, 1.8, .9), 2: (4, 1.1, .6)}
+COR_NOME = "#2E2459"                # mesma tinta das letras
+HALO = "#8C7FD9"                    # tom claro da mesma cor, para o raio aparecer no céu escuro
+NUCLEO = "#E4DEFF"
 
 
-def desenha(segs, meio="#5CE1FF", escala=1.0):
+def desenha(segs, meio=COR_NOME, escala=1.0):
     out = []
-    for k, (cls, cor) in enumerate([("eg", "#8B5CF6"), ("em", meio), ("ec", "#F6FCFF")]):
+    for k, (cls, cor) in enumerate([("eg", HALO), ("em", meio), ("ec", NUCLEO)]):
         out.append(f'<g class="{cls}" stroke="{cor}">' + "".join(
             f'<path d="{d_de(p)}" stroke-width="{f(ESP[n][k] * escala)}"/>' for p, n in segs) + "</g>")
     return "".join(out)
@@ -251,7 +254,7 @@ def overlay_svg(direita, abertura=1.0, visiveis=0, golpes=(), crepitar=False, cl
                 y0 = L["y"] + rnd.uniform(0, L["h"])
                 segs.append((raio(x0, y0, x0 + rnd.uniform(14, 30), y0 + rnd.uniform(-14, 14), 5, 4), 2))
         if segs:
-            partes.append(desenha(segs, meio="#37DAFF", escala=1.2))
+            partes.append(desenha(segs, escala=1.2))
 
     for i in golpes:
         lx, ly = letras[i]["topo"]
@@ -262,8 +265,8 @@ def overlay_svg(direita, abertura=1.0, visiveis=0, golpes=(), crepitar=False, cl
             r0, r1 = rnd.uniform(4, 8), rnd.uniform(14, 28)
             riscos.append(f"M{f(lx + math.cos(a) * r0)} {f(ly + math.sin(a) * r0)} "
                           f"L{f(lx + math.cos(a) * r1)} {f(ly + math.sin(a) * r1)}")
-        partes.append(f'<circle cx="{f(lx)}" cy="{f(ly)}" r="11" fill="none" stroke="#F6FCFF" stroke-width="2.2"/>'
-                      f'<path d="{" ".join(riscos)}" stroke="#FFE14A" stroke-width="1.6" fill="none"/>')
+        partes.append(f'<circle cx="{f(lx)}" cy="{f(ly)}" r="11" fill="none" stroke="{COR_NOME}" stroke-width="2.2"/>'
+                      f'<path d="{" ".join(riscos)}" stroke="{COR_NOME}" stroke-width="1.6" fill="none"/>')
 
     if raio_grande:
         alvo = cx + rnd.uniform(-120, 120)
