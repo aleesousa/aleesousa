@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="assets/overview-static.webp" title="Abrir versão estática"><img src="assets/overview.webp" width="100%" alt="Alexandre Sousa · Ciência de Dados e Engenharia de IA · Brasília, DF"></a>
+  <a href="assets/overview-static.webp" title="Abrir versão estática"><img src="assets/overview.webp" width="100%" alt="Alexandre Sousa · Engenharia de IA e Ciência de Dados · Brasília, DF"></a>
 </p>
 
 <p align="center">
@@ -48,9 +48,11 @@ Este repositório é o README de perfil do GitHub. Tudo o que aparece acima é H
 | --- | --- |
 | [`README.md`](README.md) | Conteúdo da página de perfil. |
 | [`assets/`](assets/) | Abertura animada (`overview.webp`, com versão estática `overview-static.webp`), botões, títulos das seções e cards dos projetos em SVG. |
-| [`scripts/overview.py`](scripts/overview.py) | Gera `assets/overview.webp` a partir do GIF de abertura: corta a faixa de legenda, troca o painel final pelo nome montado por raios e segura o último quadro. Rode `python scripts/overview.py caminho/do/gif`. |
+| [`scripts/overview.py`](scripts/overview.py) | Gera `assets/overview.webp` a partir do GIF de abertura: corta a faixa de legenda, troca o painel final pelo nome montado por raios, com letras recortadas do alfabeto de grafite, e segura o último quadro. Rode `python scripts/overview.py caminho/do/gif caminho/do/alfabeto.png`. |
 | [`scripts/atividade.py`](scripts/atividade.py) | Lê o calendário público de contribuições e desenha `assets/atividade.svg`, o circuito animado. Usa apenas a biblioteca padrão do Python. |
 | [`.github/workflows/atividade.yml`](.github/workflows/atividade.yml) | Roda o script todo dia às 04h17 (Brasília), em pushes que alteram o script e sob demanda, e faz commit do SVG só quando ele muda. |
+
+As letras do nome na abertura vêm da [coleção de letras do alfabeto de graffiti criativo](https://www.magnific.com/br/vetores-gratis/colecao-de-letras-do-alfabeto-de-graffiti-criativo_19256061.htm), vetor gratuito da Freepik/Magnific.
 
 **Gerar o circuito localmente**
 
