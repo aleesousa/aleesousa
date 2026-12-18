@@ -7,7 +7,9 @@ from urllib.request import urlopen
 from xml.etree import ElementTree
 
 DESTINO = Path(__file__).resolve().parents[1] / "assets" / "atividade.svg"
-CORES = ("#252455", "#584EAF", "#8974DA", "#A78BFA", "#E5DDFF")
+CORES = ("#22213F", "#5A4712", "#9C7A10", "#E0A800", "#FFD95A")
+# Do preto ao amarelo. "AS" em Bungee (SIL OFL 1.1) convertido em contorno por scripts/marca.py.
+CONTORNO_AS = "M10.9 -1.4Q10.9 0 9.5 0H3.6Q2.2 0 2.2 -1.4V-12Q2.2 -13.2 2.5 -14.8Q2.9 -16.3 3.7 -18.4L7.2 -27.5Q7.6 -28.8 9.2 -28.8H20Q21.6 -28.8 22 -27.5L25.5 -18.4Q26.3 -16.3 26.7 -14.8Q27 -13.2 27 -12V-1.4Q27 0 25.6 0H19.6Q18 0 18 -1.4V-7H10.9ZM13.2 -20.4 11.3 -14.3H17.6L15.7 -20.4Q15.4 -21.1 15 -21.1H14Q13.5 -21.1 13.2 -20.4ZM44.3 0H31.7Q30.2 0 30.2 -1.4V-6.1Q30.2 -7.6 31.7 -7.6H42.4Q43 -7.6 43.2 -7.9Q43.5 -8.2 43.5 -8.7Q43.5 -9.4 43.2 -9.7Q43 -10 42.4 -10.1L36.4 -10.9Q33.6 -11.4 31.9 -12.8Q30.2 -14.2 30.2 -17.6V-21.8Q30.2 -25.2 32.4 -27Q34.6 -28.8 38.5 -28.8H49.7Q51.2 -28.8 51.2 -27.4V-22.6Q51.2 -21.2 49.7 -21.2H40.4Q39.3 -21.2 39.3 -20Q39.3 -18.8 40.4 -18.7L46.4 -17.9Q48.2 -17.6 49.6 -16.9Q51 -16.2 51.8 -14.8Q52.6 -13.5 52.6 -11.2V-7Q52.6 -3.6 50.4 -1.8Q48.2 0 44.3 0Z"
 
 
 class Calendario(HTMLParser):
@@ -43,7 +45,7 @@ def desenhar(dias):
       <linearGradient id="base" x2="1" y2="1"><stop stop-color="#1B194B"/><stop offset=".6" stop-color="#0D111F"/><stop offset="1" stop-color="#1D1953"/></linearGradient>
       <linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#D7C9FF"/><stop offset=".52" stop-color="#6553BD"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
       <linearGradient id="die" x2=".45" y2="1"><stop stop-color="#5143AD"/><stop offset="1" stop-color="#15153B"/></linearGradient>
-      <radialGradient id="hot"><stop stop-color="#FFFFFF"/><stop offset=".25" stop-color="#96F8FF" stop-opacity=".86"/><stop offset="1" stop-color="#37DAFF" stop-opacity="0"/></radialGradient>
+      <radialGradient id="hot"><stop stop-color="#FFFFFF"/><stop offset=".25" stop-color="#E8F4FF" stop-opacity=".9"/><stop offset="1" stop-color="#5BC0FF" stop-opacity="0"/></radialGradient>
       <radialGradient id="halo"><stop stop-color="#B7A5FF"/><stop offset="1" stop-color="#8156FF" stop-opacity="0"/></radialGradient>
       <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".8" fill="#9385F4" opacity=".2"/></pattern>
       <g id="via"><circle r="4" fill="#100E2C" stroke="#9081D6" stroke-width="1.6"/><circle r="1.3" fill="#BFB5FF"/></g>
@@ -84,7 +86,7 @@ def desenhar(dias):
             trace(d)
             via(endx,endy)
             if k in (0,2):
-                pulse(d,-(k+1)*.49-(side+1)*.5,1.8,4,'#CDB9FF')
+                pulse(d,-(k+1)*.49-(side+1)*.5,1.8,4,'#FFC72C')
         for k in range(4):
             y=157+side*(k+1)*13
             d=f'M78 {y} H{44+k*8} l-16 {side*16} v{side*27}'
@@ -99,7 +101,7 @@ def desenhar(dias):
         trace(f'M296 {y} H936 l12 {(-9 if y==67 else 9)} h13','#534A94',1.5)
         via(296,y)
         via(961,y+(-9 if y==67 else 9))
-        pulse(f'M296 {y}H936',-1 if y==67 else -3,3,4,'#A78BFA')
+        pulse(f'M296 {y}H936',-1 if y==67 else -3,3,4,'#FFC72C')
     emit(f'<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">{dates}</text>')
     emit(f'<text x="290" y="289" font-size="17" fill="#D6CFFA">{active} {label}</text>')
     emit('<text class="mono" x="758" y="289">Menos</text><text class="mono" x="965" y="289" text-anchor="end">Mais</text>')
@@ -124,20 +126,20 @@ def desenhar(dias):
             x = 296 + 13 * (j // 7)
             start=round((k*2-row*.73-.55)%cycle-cycle,3)
             duration=round(1+(x-296)/730,3)
-            emit(f'<rect x="{x-6}" y="{y-7}" width="12" height="14" rx="2" fill="#BBFAFF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;{.6/cycle:.6f};1" begin="{start}s" dur="{cycle}s" repeatCount="indefinite"/></rect>')
-            pulse(f'M{x} {y}'+d,start,duration,cycle,'#86EAFD' if row%2 else '#DEB9FF')
+            emit(f'<rect x="{x-6}" y="{y-7}" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;{.6/cycle:.6f};1" begin="{start}s" dur="{cycle}s" repeatCount="indefinite"/></rect>')
+            pulse(f'M{x} {y}'+d,start,duration,cycle,'#FFC72C' if row%2 else '#FFD95A')
     emit('<circle cx="137" cy="157" r="104" fill="url(#halo)"><animate attributeName="opacity" values=".22;.67;.22" dur="2s" repeatCount="indefinite"/></circle>')
     for a in (0,90,180,270):
         emit(f'<g transform="rotate({a} 137 157)">')
         for k in range(-4,5):
             emit(f'<rect x="190" y="{154+k*13}" width="16" height="6" rx="1.5" fill="url(#metal)"/>')
         emit('</g>')
-    emit('''<rect x="79" y="99" width="116" height="116" rx="11" stroke="url(#metal)" stroke-width="3" fill="#0D1117"/>
+    emit(f'''<rect x="79" y="99" width="116" height="116" rx="11" stroke="url(#metal)" stroke-width="3" fill="#0D1117"/>
     <rect x="89" y="109" width="96" height="96" rx="6" fill="url(#die)" stroke="#887ADE"/>
-    <rect x="92" y="112" width="90" height="90" rx="5" fill="none" stroke="#BBEEFF" stroke-width="2" stroke-dasharray="26 324" pathLength="350">
+    <rect x="92" y="112" width="90" height="90" rx="5" fill="none" stroke="#E8F4FF" stroke-width="2" stroke-dasharray="26 324" pathLength="350">
     <animate attributeName="stroke-dashoffset" from="0" to="-350" dur="3s" repeatCount="indefinite"/></rect>
     <circle cx="101" cy="121" r="2.5" fill="#DBCCFF"/>
-    <text x="137" y="164" text-anchor="middle" font-size="36" letter-spacing="-2" font-weight="bold">AS</text>
+    <path d="{CONTORNO_AS}" transform="translate(109.9 166)" fill="#FFC72C"/>
     <text x="137" y="186" text-anchor="middle" style="font:12px Consolas,monospace;letter-spacing:3px;fill:#CFCAFF">CORE</text>
     </svg>''')
     svg = "\n".join(out) + "\n"
