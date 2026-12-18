@@ -1,5 +1,6 @@
 """Gera o circuito animado usando o calendário público de contribuições."""
 
+import re
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -16,6 +17,9 @@ class Calendario(HTMLParser):
     def __init__(self):
         super().__init__()
         self.dias = {}
+        self.ids = {}           # id da célula -> data
+        self.dicas = {}         # id da célula -> texto da dica ("3 contributions on ...")
+        self._dica = None
 
     def handle_starttag(self, tag, attrs):
         dados = dict(attrs)
@@ -23,10 +27,36 @@ class Calendario(HTMLParser):
             nivel = int(dados["data-level"])
             if not 0 <= nivel < len(CORES):
                 raise ValueError("Nível de contribuição desconhecido")
-            self.dias[date.fromisoformat(dados["data-date"])] = nivel
+            dia = date.fromisoformat(dados["data-date"])
+            self.dias[dia] = nivel
+            if "id" in dados:
+                self.ids[dados["id"]] = dia
+        elif tag == "tool-tip" and "for" in dados:
+            self._dica = dados["for"]
+            self.dicas[self._dica] = ""
+
+    def handle_data(self, texto):
+        if self._dica:
+            self.dicas[self._dica] += texto
+
+    def handle_endtag(self, tag):
+        if tag == "tool-tip":
+            self._dica = None
+
+    def contagens(self):
+        """Contribuições por dia, lidas das dicas de cada célula."""
+        total = {}
+        for celula, dia in self.ids.items():
+            texto = self.dicas.get(celula, "").strip()
+            numero = re.match(r"([\d,]+) contributions? ", texto)
+            if numero:
+                total[dia] = int(numero.group(1).replace(",", ""))
+            elif texto.startswith("No contributions"):
+                total[dia] = 0
+        return total
 
 
-def desenhar(dias):
+def desenhar(dias, contagens):
     if len(dias) < 358:
         raise ValueError("Calendário incompleto. O SVG anterior será preservado.")
     fim = max(dias)
@@ -36,8 +66,11 @@ def desenhar(dias):
         raise ValueError("Calendário com lacunas. O SVG anterior será preservado.")
     niveis = [dias[dia] for dia in periodo]
     dates = f"{inicio:%d/%m/%Y} a {fim:%d/%m/%Y}"
-    active = sum(n > 0 for n in niveis)
-    label = "dia ativo" if active == 1 else "dias ativos"
+    if any(dia not in contagens for dia in periodo):
+        raise ValueError("Contagem de contribuições incompleta. O SVG anterior será preservado.")
+    total = sum(contagens[dia] for dia in periodo)
+    label = "contribuição no último ano" if total == 1 else "contribuições no último ano"
+    numero = f"{total:,}".replace(",", ".")
     out = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="314" viewBox="0 0 1000 314" role="img">
     <title>Circuito de contribuições</title>
     <desc>Os dias ativos emitem pulsos que percorrem as trilhas da placa até o processador AS.</desc>
@@ -103,7 +136,7 @@ def desenhar(dias):
         via(961,y+(-9 if y==67 else 9))
         pulse(f'M296 {y}H936',-1 if y==67 else -3,3,4,'#FFC72C')
     emit(f'<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">{dates}</text>')
-    emit(f'<text x="290" y="289" font-size="17" fill="#D6CFFA">{active} {label}</text>')
+    emit(f'<text x="290" y="289" font-size="17" fill="#D6CFFA">{numero} {label}</text>')
     emit('<text class="mono" x="758" y="289">Menos</text><text class="mono" x="965" y="289" text-anchor="end">Mais</text>')
     for i,c in enumerate(CORES):
         emit(f'<rect x="{817+20*i}" y="276" width="15" height="14" rx="3" fill="{c}"/>')
@@ -151,5 +184,5 @@ if __name__ == "__main__":
     calendario = Calendario()
     with urlopen("https://github.com/users/aleesousa/contributions", timeout=25) as resposta:
         calendario.feed(resposta.read().decode("utf-8"))
-    svg = desenhar(calendario.dias)
+    svg = desenhar(calendario.dias, calendario.contagens())
     DESTINO.write_text(svg, encoding="utf-8", newline="\n")
