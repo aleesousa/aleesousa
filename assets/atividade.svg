@@ -113,7 +113,7 @@
     </path>
     <g><animateMotion path="M296 247H936" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.750000;1" dur="4s" begin="-3s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">21/12/2025 a 18/12/2026</text>
+<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">21/12/2025 a 19/12/2026</text>
 <text x="290" y="289" font-size="17" fill="#D6CFFA">574 contribuições no último ano</text>
 <text class="mono" x="758" y="289">Menos</text><text class="mono" x="965" y="289" text-anchor="end">Mais</text>
 <rect x="817" y="276" width="15" height="14" rx="3" fill="#22213F"/>
@@ -969,6 +969,7 @@
 <rect x="914.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="927.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="940.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="953.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="758" y="213" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-0.93s" dur="4s" repeatCount="indefinite"/></rect>
 <g opacity="0">
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.020513;0.385635;0.410250;1" dur="4s" begin="-0.93s" repeatCount="indefinite"/>
