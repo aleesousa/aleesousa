@@ -113,8 +113,8 @@
     </path>
     <g><animateMotion path="M296 247H936" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.750000;1" dur="4s" begin="-3s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">21/12/2025 a 19/12/2026</text>
-<text x="290" y="289" font-size="17" fill="#D6CFFA">574 contribuições no último ano</text>
+<text x="290" y="44" font-size="24" font-weight="bold">Circuito de contribuições</text><text class="mono" x="965" y="43" text-anchor="end">28/12/2025 a 20/12/2026</text>
+<text x="290" y="289" font-size="17" fill="#D6CFFA">589 contribuições no último ano</text>
 <text class="mono" x="758" y="289">Menos</text><text class="mono" x="965" y="289" text-anchor="end">Mais</text>
 <rect x="817" y="276" width="15" height="14" rx="3" fill="#22213F"/>
 <rect x="837" y="276" width="15" height="14" rx="3" fill="#5A4712"/>
@@ -172,25 +172,25 @@
 <rect x="875.5" y="87" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="888.5" y="87" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="901.5" y="87" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="914.5" y="87" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="914.5" y="87" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="927.5" y="87" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="940.5" y="87" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="940.5" y="87" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="953.5" y="87" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="927" y="87" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-0.55s" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="914" y="87" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-0.55s" dur="4s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.023413;0.440155;0.468250;1" dur="4s" begin="-0.55s" repeatCount="indefinite"/>
-    <path d="M933 94H251 l-24 24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.468250;1" dur="4s" begin="-0.55s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.023187;0.435925;0.463750;1" dur="4s" begin="-0.55s" repeatCount="indefinite"/>
+    <path d="M920 94H251 l-24 24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.463750;1" dur="4s" begin="-0.55s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M933 94H251 l-24 24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.468250;1" dur="4s" begin="-0.55s" repeatCount="indefinite"/>
+    <g><animateMotion path="M920 94H251 l-24 24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.463750;1" dur="4s" begin="-0.55s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="940" y="87" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-2.55s" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="927" y="87" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-2.55s" dur="4s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.023625;0.444150;0.472500;1" dur="4s" begin="-2.55s" repeatCount="indefinite"/>
-    <path d="M946 94H251 l-24 24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.472500;1" dur="4s" begin="-2.55s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.023413;0.440155;0.468250;1" dur="4s" begin="-2.55s" repeatCount="indefinite"/>
+    <path d="M933 94H251 l-24 24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.468250;1" dur="4s" begin="-2.55s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M946 94H251 l-24 24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.472500;1" dur="4s" begin="-2.55s" repeatCount="indefinite"/>
+    <g><animateMotion path="M933 94H251 l-24 24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.468250;1" dur="4s" begin="-2.55s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <path d="M971 115H241 l-16 16 H195" fill="none" stroke="#564B99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <use href="#via" x="277" y="115"/>
@@ -203,13 +203,13 @@
 <rect x="355.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="368.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="381.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="394.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="407.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="394.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="407.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="420.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="433.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="446.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="446.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="459.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="472.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="472.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="485.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="498.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="511.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
@@ -233,83 +233,82 @@
 <rect x="745.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="758.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="771.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="784.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="797.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="810.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="823.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="836.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="784.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="797.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="810.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="823.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="836.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="849.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="862.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="862.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="875.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="888.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="901.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="914.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="927.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="940.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="953.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="407" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-1.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="927.5" y="108" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="940.5" y="108" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="394" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-1.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003625;0.068150;0.072500;1" dur="16s" begin="-1.28s" repeatCount="indefinite"/>
-    <path d="M413 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.072500;1" dur="16s" begin="-1.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003569;0.067092;0.071375;1" dur="16s" begin="-1.28s" repeatCount="indefinite"/>
+    <path d="M400 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.071375;1" dur="16s" begin="-1.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M413 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.072500;1" dur="16s" begin="-1.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M400 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.071375;1" dur="16s" begin="-1.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="459" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-15.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="446" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-15.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003850;0.072380;0.077000;1" dur="16s" begin="-15.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003794;0.071322;0.075875;1" dur="16s" begin="-15.28s" repeatCount="indefinite"/>
+    <path d="M452 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.075875;1" dur="16s" begin="-15.28s" repeatCount="indefinite"/>
+    </path>
+    <g><animateMotion path="M452 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.075875;1" dur="16s" begin="-15.28s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
+<rect x="459" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-13.28s" dur="16s" repeatCount="indefinite"/></rect>
+<g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003850;0.072380;0.077000;1" dur="16s" begin="-13.28s" repeatCount="indefinite"/>
     <path d="M465 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.077000;1" dur="16s" begin="-15.28s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.077000;1" dur="16s" begin="-13.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M465 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.077000;1" dur="16s" begin="-15.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M465 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.077000;1" dur="16s" begin="-13.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="472" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-13.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="784" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-11.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003903;0.073379;0.078063;1" dur="16s" begin="-13.28s" repeatCount="indefinite"/>
-    <path d="M478 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.078063;1" dur="16s" begin="-13.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005241;0.098524;0.104813;1" dur="16s" begin="-11.28s" repeatCount="indefinite"/>
+    <path d="M790 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.104813;1" dur="16s" begin="-11.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M478 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.078063;1" dur="16s" begin="-13.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M790 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.104813;1" dur="16s" begin="-11.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="797" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-11.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="810" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-9.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005297;0.099581;0.105938;1" dur="16s" begin="-11.28s" repeatCount="indefinite"/>
-    <path d="M803 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.105938;1" dur="16s" begin="-11.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005350;0.100580;0.107000;1" dur="16s" begin="-9.28s" repeatCount="indefinite"/>
+    <path d="M816 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.107000;1" dur="16s" begin="-9.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M803 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.105938;1" dur="16s" begin="-11.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M816 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.107000;1" dur="16s" begin="-9.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="823" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-9.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="836" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-7.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005406;0.101637;0.108125;1" dur="16s" begin="-9.28s" repeatCount="indefinite"/>
-    <path d="M829 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.108125;1" dur="16s" begin="-9.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005463;0.102695;0.109250;1" dur="16s" begin="-7.28s" repeatCount="indefinite"/>
+    <path d="M842 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.109250;1" dur="16s" begin="-7.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M829 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.108125;1" dur="16s" begin="-9.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M842 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.109250;1" dur="16s" begin="-7.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="849" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-7.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="849" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-5.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005519;0.103752;0.110375;1" dur="16s" begin="-7.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005519;0.103752;0.110375;1" dur="16s" begin="-5.28s" repeatCount="indefinite"/>
     <path d="M855 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.110375;1" dur="16s" begin="-7.28s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.110375;1" dur="16s" begin="-5.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M855 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.110375;1" dur="16s" begin="-7.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M855 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.110375;1" dur="16s" begin="-5.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="862" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-5.28s" dur="16s" repeatCount="indefinite"/></rect>
+<rect x="927" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-3.28s" dur="16s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005575;0.104810;0.111500;1" dur="16s" begin="-5.28s" repeatCount="indefinite"/>
-    <path d="M868 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.111500;1" dur="16s" begin="-5.28s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005853;0.110039;0.117062;1" dur="16s" begin="-3.28s" repeatCount="indefinite"/>
+    <path d="M933 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.117062;1" dur="16s" begin="-3.28s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M868 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.111500;1" dur="16s" begin="-5.28s" repeatCount="indefinite"/>
-    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="940" y="108" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.037500;1" begin="-3.28s" dur="16s" repeatCount="indefinite"/></rect>
-<g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005906;0.111037;0.118125;1" dur="16s" begin="-3.28s" repeatCount="indefinite"/>
-    <path d="M946 115H241 l-16 16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.118125;1" dur="16s" begin="-3.28s" repeatCount="indefinite"/>
-    </path>
-    <g><animateMotion path="M946 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.118125;1" dur="16s" begin="-3.28s" repeatCount="indefinite"/>
+    <g><animateMotion path="M933 115H241 l-16 16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.117062;1" dur="16s" begin="-3.28s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <path d="M971 136H231 l-8 8 H195" fill="none" stroke="#564B99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <use href="#via" x="277" y="136"/>
@@ -324,8 +323,8 @@
 <rect x="381.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="394.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="407.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="420.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="433.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="420.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="433.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="446.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="459.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="472.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
@@ -352,115 +351,114 @@
 <rect x="745.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="758.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="771.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="784.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="797.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="810.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="823.5" y="129" width="11" height="14" rx="2" fill="#FFD95A"/>
-<rect x="836.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="784.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="797.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="810.5" y="129" width="11" height="14" rx="2" fill="#FFD95A"/>
+<rect x="823.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="836.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="849.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="862.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="862.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
 <rect x="875.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="888.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="901.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="914.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="927.5" y="129" width="11" height="14" rx="2" fill="#E0A800"/>
-<rect x="940.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="953.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="433" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-2.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="888.5" y="129" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="901.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="914.5" y="129" width="11" height="14" rx="2" fill="#E0A800"/>
+<rect x="927.5" y="129" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="940.5" y="129" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="420" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-2.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002492;0.046843;0.049833;1" dur="24s" begin="-2.01s" repeatCount="indefinite"/>
-    <path d="M439 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.049833;1" dur="24s" begin="-2.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002454;0.046138;0.049083;1" dur="24s" begin="-2.01s" repeatCount="indefinite"/>
+    <path d="M426 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.049083;1" dur="24s" begin="-2.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M439 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.049833;1" dur="24s" begin="-2.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M426 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.049083;1" dur="24s" begin="-2.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="797" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-0.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="784" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-0.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003531;0.066388;0.070625;1" dur="24s" begin="-0.01s" repeatCount="indefinite"/>
-    <path d="M803 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.070625;1" dur="24s" begin="-0.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003494;0.065683;0.069875;1" dur="24s" begin="-0.01s" repeatCount="indefinite"/>
+    <path d="M790 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.069875;1" dur="24s" begin="-0.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M803 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.070625;1" dur="24s" begin="-0.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M790 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.069875;1" dur="24s" begin="-0.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="823" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-22.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="810" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-22.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003604;0.067758;0.072083;1" dur="24s" begin="-22.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003567;0.067053;0.071333;1" dur="24s" begin="-22.01s" repeatCount="indefinite"/>
+    <path d="M816 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.071333;1" dur="24s" begin="-22.01s" repeatCount="indefinite"/>
+    </path>
+    <g><animateMotion path="M816 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.071333;1" dur="24s" begin="-22.01s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
+<rect x="823" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-20.01s" dur="24s" repeatCount="indefinite"/></rect>
+<g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003604;0.067758;0.072083;1" dur="24s" begin="-20.01s" repeatCount="indefinite"/>
     <path d="M829 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.072083;1" dur="24s" begin="-22.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.072083;1" dur="24s" begin="-20.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M829 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.072083;1" dur="24s" begin="-22.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M829 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.072083;1" dur="24s" begin="-20.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="836" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-20.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="836" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-18.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003642;0.068463;0.072833;1" dur="24s" begin="-20.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003642;0.068463;0.072833;1" dur="24s" begin="-18.01s" repeatCount="indefinite"/>
     <path d="M842 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.072833;1" dur="24s" begin="-20.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.072833;1" dur="24s" begin="-18.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M842 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.072833;1" dur="24s" begin="-20.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M842 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.072833;1" dur="24s" begin="-18.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="849" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-18.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="849" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-16.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003679;0.069168;0.073583;1" dur="24s" begin="-18.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003679;0.069168;0.073583;1" dur="24s" begin="-16.01s" repeatCount="indefinite"/>
     <path d="M855 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.073583;1" dur="24s" begin="-18.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.073583;1" dur="24s" begin="-16.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M855 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.073583;1" dur="24s" begin="-18.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M855 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.073583;1" dur="24s" begin="-16.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="862" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-16.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="862" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-14.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003717;0.069873;0.074333;1" dur="24s" begin="-16.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003717;0.069873;0.074333;1" dur="24s" begin="-14.01s" repeatCount="indefinite"/>
     <path d="M868 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.074333;1" dur="24s" begin="-16.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.074333;1" dur="24s" begin="-14.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M868 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.074333;1" dur="24s" begin="-16.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M868 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.074333;1" dur="24s" begin="-14.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="875" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-14.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="875" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-12.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003752;0.070539;0.075042;1" dur="24s" begin="-14.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003752;0.070539;0.075042;1" dur="24s" begin="-12.01s" repeatCount="indefinite"/>
     <path d="M881 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.075042;1" dur="24s" begin="-14.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.075042;1" dur="24s" begin="-12.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M881 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.075042;1" dur="24s" begin="-14.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M881 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.075042;1" dur="24s" begin="-12.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="888" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-12.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="888" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-10.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003790;0.071244;0.075792;1" dur="24s" begin="-12.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003790;0.071244;0.075792;1" dur="24s" begin="-10.01s" repeatCount="indefinite"/>
     <path d="M894 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.075792;1" dur="24s" begin="-12.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.075792;1" dur="24s" begin="-10.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M894 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.075792;1" dur="24s" begin="-12.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M894 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.075792;1" dur="24s" begin="-10.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="901" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-10.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="901" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-8.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003827;0.071949;0.076542;1" dur="24s" begin="-10.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003827;0.071949;0.076542;1" dur="24s" begin="-8.01s" repeatCount="indefinite"/>
     <path d="M907 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.076542;1" dur="24s" begin="-10.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.076542;1" dur="24s" begin="-8.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M907 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.076542;1" dur="24s" begin="-10.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M907 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.076542;1" dur="24s" begin="-8.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="914" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-8.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="914" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-6.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003865;0.072654;0.077292;1" dur="24s" begin="-8.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003865;0.072654;0.077292;1" dur="24s" begin="-6.01s" repeatCount="indefinite"/>
     <path d="M920 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.077292;1" dur="24s" begin="-8.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.077292;1" dur="24s" begin="-6.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M920 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.077292;1" dur="24s" begin="-8.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M920 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.077292;1" dur="24s" begin="-6.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="927" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-6.01s" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="927" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-4.01s" dur="24s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003902;0.073359;0.078042;1" dur="24s" begin="-6.01s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003902;0.073359;0.078042;1" dur="24s" begin="-4.01s" repeatCount="indefinite"/>
     <path d="M933 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.078042;1" dur="24s" begin="-6.01s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.078042;1" dur="24s" begin="-4.01s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M933 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.078042;1" dur="24s" begin="-6.01s" repeatCount="indefinite"/>
-    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="940" y="129" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.025000;1" begin="-4.01s" dur="24s" repeatCount="indefinite"/></rect>
-<g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003938;0.074025;0.078750;1" dur="24s" begin="-4.01s" repeatCount="indefinite"/>
-    <path d="M946 136H231 l-8 8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.078750;1" dur="24s" begin="-4.01s" repeatCount="indefinite"/>
-    </path>
-    <g><animateMotion path="M946 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.078750;1" dur="24s" begin="-4.01s" repeatCount="indefinite"/>
+    <g><animateMotion path="M933 136H231 l-8 8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.078042;1" dur="24s" begin="-4.01s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <path d="M971 157H221 l0 0 H195" fill="none" stroke="#564B99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <use href="#via" x="277" y="157"/>
@@ -473,8 +471,8 @@
 <rect x="355.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="368.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="381.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="394.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="407.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="394.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="407.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="420.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="433.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="446.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
@@ -482,15 +480,15 @@
 <rect x="472.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="485.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="498.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="511.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="524.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="511.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="524.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="537.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="550.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="563.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="576.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="589.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="602.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="615.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="602.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="615.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="628.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="641.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="654.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
@@ -500,8 +498,8 @@
 <rect x="706.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="719.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="732.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="745.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="758.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="745.5" y="150" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="758.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="771.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="784.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="797.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
@@ -515,47 +513,46 @@
 <rect x="901.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="914.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="927.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="940.5" y="150" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="953.5" y="150" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="407" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-2.74s" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="940.5" y="150" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="394" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-2.74s" dur="10s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005800;0.109040;0.116000;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
-    <path d="M413 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.116000;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005710;0.107348;0.114200;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
+    <path d="M400 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.114200;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M413 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.116000;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
+    <g><animateMotion path="M400 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.114200;1" dur="10s" begin="-2.74s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="524" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-0.74s" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="511" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-0.74s" dur="10s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.006605;0.124174;0.132100;1" dur="10s" begin="-0.74s" repeatCount="indefinite"/>
-    <path d="M530 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.132100;1" dur="10s" begin="-0.74s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.006515;0.122482;0.130300;1" dur="10s" begin="-0.74s" repeatCount="indefinite"/>
+    <path d="M517 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.130300;1" dur="10s" begin="-0.74s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M530 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.132100;1" dur="10s" begin="-0.74s" repeatCount="indefinite"/>
+    <g><animateMotion path="M517 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.130300;1" dur="10s" begin="-0.74s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="615" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-8.74s" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="602" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-8.74s" dur="10s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.007225;0.135830;0.144500;1" dur="10s" begin="-8.74s" repeatCount="indefinite"/>
-    <path d="M621 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.144500;1" dur="10s" begin="-8.74s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.007135;0.134138;0.142700;1" dur="10s" begin="-8.74s" repeatCount="indefinite"/>
+    <path d="M608 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.142700;1" dur="10s" begin="-8.74s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M621 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.144500;1" dur="10s" begin="-8.74s" repeatCount="indefinite"/>
+    <g><animateMotion path="M608 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.142700;1" dur="10s" begin="-8.74s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="758" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-6.74s" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="745" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-6.74s" dur="10s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.008205;0.154254;0.164100;1" dur="10s" begin="-6.74s" repeatCount="indefinite"/>
-    <path d="M764 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.164100;1" dur="10s" begin="-6.74s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.008115;0.152562;0.162300;1" dur="10s" begin="-6.74s" repeatCount="indefinite"/>
+    <path d="M751 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.162300;1" dur="10s" begin="-6.74s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M764 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.164100;1" dur="10s" begin="-6.74s" repeatCount="indefinite"/>
+    <g><animateMotion path="M751 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.162300;1" dur="10s" begin="-6.74s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="953" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-4.74s" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="940" y="150" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.060000;1" begin="-4.74s" dur="10s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.009540;0.179352;0.190800;1" dur="10s" begin="-4.74s" repeatCount="indefinite"/>
-    <path d="M959 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.190800;1" dur="10s" begin="-4.74s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.009450;0.177660;0.189000;1" dur="10s" begin="-4.74s" repeatCount="indefinite"/>
+    <path d="M946 157H221 l0 0 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.189000;1" dur="10s" begin="-4.74s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M959 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.190800;1" dur="10s" begin="-4.74s" repeatCount="indefinite"/>
+    <g><animateMotion path="M946 157H221 l0 0 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.189000;1" dur="10s" begin="-4.74s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <path d="M971 178H231 l-8 -8 H195" fill="none" stroke="#564B99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <use href="#via" x="277" y="178"/>
@@ -571,21 +568,21 @@
 <rect x="394.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="407.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="420.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="433.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="433.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="446.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="459.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="459.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="472.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="485.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="498.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="511.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="524.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="511.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="524.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="537.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="550.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="563.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="576.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="589.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="602.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="615.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="602.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="615.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="628.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="641.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="654.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
@@ -598,155 +595,154 @@
 <rect x="745.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="758.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="771.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="784.5" y="171" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="784.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
 <rect x="797.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
 <rect x="810.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="823.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="836.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="823.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="836.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
 <rect x="849.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="862.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="875.5" y="171" width="11" height="14" rx="2" fill="#E0A800"/>
+<rect x="862.5" y="171" width="11" height="14" rx="2" fill="#E0A800"/>
+<rect x="875.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="888.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="901.5" y="171" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="901.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
 <rect x="914.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="927.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="940.5" y="171" width="11" height="14" rx="2" fill="#FFD95A"/>
-<rect x="953.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
-<rect x="446" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-3.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="927.5" y="171" width="11" height="14" rx="2" fill="#FFD95A"/>
+<rect x="940.5" y="171" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="433" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-3.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001785;0.033564;0.035706;1" dur="34s" begin="-3.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001759;0.033066;0.035176;1" dur="34s" begin="-3.47s" repeatCount="indefinite"/>
+    <path d="M439 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.035176;1" dur="34s" begin="-3.47s" repeatCount="indefinite"/>
+    </path>
+    <g><animateMotion path="M439 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.035176;1" dur="34s" begin="-3.47s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
+<rect x="446" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-1.47s" dur="34s" repeatCount="indefinite"/></rect>
+<g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001785;0.033564;0.035706;1" dur="34s" begin="-1.47s" repeatCount="indefinite"/>
     <path d="M452 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.035706;1" dur="34s" begin="-3.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.035706;1" dur="34s" begin="-1.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M452 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.035706;1" dur="34s" begin="-3.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M452 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.035706;1" dur="34s" begin="-1.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="459" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-1.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="511" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-33.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001812;0.034061;0.036235;1" dur="34s" begin="-1.47s" repeatCount="indefinite"/>
-    <path d="M465 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.036235;1" dur="34s" begin="-1.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001916;0.036024;0.038324;1" dur="34s" begin="-33.47s" repeatCount="indefinite"/>
+    <path d="M517 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.038324;1" dur="34s" begin="-33.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M465 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.036235;1" dur="34s" begin="-1.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M517 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.038324;1" dur="34s" begin="-33.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="524" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-33.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="602" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-31.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001943;0.036522;0.038853;1" dur="34s" begin="-33.47s" repeatCount="indefinite"/>
-    <path d="M530 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.038853;1" dur="34s" begin="-33.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002099;0.039452;0.041971;1" dur="34s" begin="-31.47s" repeatCount="indefinite"/>
+    <path d="M608 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.041971;1" dur="34s" begin="-31.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M530 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.038853;1" dur="34s" begin="-33.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M608 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.041971;1" dur="34s" begin="-31.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="615" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-31.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="784" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-29.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002125;0.039950;0.042500;1" dur="34s" begin="-31.47s" repeatCount="indefinite"/>
-    <path d="M621 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.042500;1" dur="34s" begin="-31.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002466;0.046364;0.049324;1" dur="34s" begin="-29.47s" repeatCount="indefinite"/>
+    <path d="M790 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.049324;1" dur="34s" begin="-29.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M621 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.042500;1" dur="34s" begin="-31.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M790 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.049324;1" dur="34s" begin="-29.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="797" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-29.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="797" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-27.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002493;0.046862;0.049853;1" dur="34s" begin="-29.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002493;0.046862;0.049853;1" dur="34s" begin="-27.47s" repeatCount="indefinite"/>
     <path d="M803 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.049853;1" dur="34s" begin="-29.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.049853;1" dur="34s" begin="-27.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M803 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.049853;1" dur="34s" begin="-29.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M803 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.049853;1" dur="34s" begin="-27.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="810" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-27.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="810" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-25.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002518;0.047332;0.050353;1" dur="34s" begin="-27.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002518;0.047332;0.050353;1" dur="34s" begin="-25.47s" repeatCount="indefinite"/>
     <path d="M816 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.050353;1" dur="34s" begin="-27.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.050353;1" dur="34s" begin="-25.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M816 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.050353;1" dur="34s" begin="-27.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M816 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.050353;1" dur="34s" begin="-25.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="823" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-25.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="823" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-23.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002544;0.047829;0.050882;1" dur="34s" begin="-25.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002544;0.047829;0.050882;1" dur="34s" begin="-23.47s" repeatCount="indefinite"/>
     <path d="M829 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.050882;1" dur="34s" begin="-25.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.050882;1" dur="34s" begin="-23.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M829 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.050882;1" dur="34s" begin="-25.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M829 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.050882;1" dur="34s" begin="-23.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="836" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-23.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="836" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-21.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002571;0.048327;0.051412;1" dur="34s" begin="-23.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002571;0.048327;0.051412;1" dur="34s" begin="-21.47s" repeatCount="indefinite"/>
     <path d="M842 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.051412;1" dur="34s" begin="-23.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.051412;1" dur="34s" begin="-21.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M842 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.051412;1" dur="34s" begin="-23.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M842 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.051412;1" dur="34s" begin="-21.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="849" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-21.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="849" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-19.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002597;0.048825;0.051941;1" dur="34s" begin="-21.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002597;0.048825;0.051941;1" dur="34s" begin="-19.47s" repeatCount="indefinite"/>
     <path d="M855 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.051941;1" dur="34s" begin="-21.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.051941;1" dur="34s" begin="-19.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M855 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.051941;1" dur="34s" begin="-21.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M855 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.051941;1" dur="34s" begin="-19.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="862" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-19.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="862" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-17.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002624;0.049322;0.052471;1" dur="34s" begin="-19.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002624;0.049322;0.052471;1" dur="34s" begin="-17.47s" repeatCount="indefinite"/>
     <path d="M868 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.052471;1" dur="34s" begin="-19.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.052471;1" dur="34s" begin="-17.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M868 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.052471;1" dur="34s" begin="-19.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M868 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.052471;1" dur="34s" begin="-17.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="875" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-17.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="875" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-15.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002649;0.049792;0.052971;1" dur="34s" begin="-17.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002649;0.049792;0.052971;1" dur="34s" begin="-15.47s" repeatCount="indefinite"/>
     <path d="M881 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.052971;1" dur="34s" begin="-17.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.052971;1" dur="34s" begin="-15.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M881 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.052971;1" dur="34s" begin="-17.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M881 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.052971;1" dur="34s" begin="-15.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="888" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-15.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="888" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-13.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002675;0.050290;0.053500;1" dur="34s" begin="-15.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002675;0.050290;0.053500;1" dur="34s" begin="-13.47s" repeatCount="indefinite"/>
     <path d="M894 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.053500;1" dur="34s" begin="-15.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.053500;1" dur="34s" begin="-13.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M894 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.053500;1" dur="34s" begin="-15.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M894 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.053500;1" dur="34s" begin="-13.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="901" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-13.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="901" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-11.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002701;0.050788;0.054029;1" dur="34s" begin="-13.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002701;0.050788;0.054029;1" dur="34s" begin="-11.47s" repeatCount="indefinite"/>
     <path d="M907 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.054029;1" dur="34s" begin="-13.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.054029;1" dur="34s" begin="-11.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M907 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.054029;1" dur="34s" begin="-13.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M907 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.054029;1" dur="34s" begin="-11.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="914" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-11.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="914" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-9.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002728;0.051285;0.054559;1" dur="34s" begin="-11.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002728;0.051285;0.054559;1" dur="34s" begin="-9.47s" repeatCount="indefinite"/>
     <path d="M920 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.054559;1" dur="34s" begin="-11.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.054559;1" dur="34s" begin="-9.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M920 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.054559;1" dur="34s" begin="-11.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M920 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.054559;1" dur="34s" begin="-9.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="927" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-9.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="927" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-7.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002754;0.051783;0.055088;1" dur="34s" begin="-9.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002754;0.051783;0.055088;1" dur="34s" begin="-7.47s" repeatCount="indefinite"/>
     <path d="M933 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.055088;1" dur="34s" begin="-9.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.055088;1" dur="34s" begin="-7.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M933 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.055088;1" dur="34s" begin="-9.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M933 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.055088;1" dur="34s" begin="-7.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="940" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-7.47s" dur="34s" repeatCount="indefinite"/></rect>
+<rect x="940" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-5.47s" dur="34s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002779;0.052253;0.055588;1" dur="34s" begin="-7.47s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002779;0.052253;0.055588;1" dur="34s" begin="-5.47s" repeatCount="indefinite"/>
     <path d="M946 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.055588;1" dur="34s" begin="-7.47s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.055588;1" dur="34s" begin="-5.47s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M946 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.055588;1" dur="34s" begin="-7.47s" repeatCount="indefinite"/>
-    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="953" y="171" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.017647;1" begin="-5.47s" dur="34s" repeatCount="indefinite"/></rect>
-<g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002806;0.052751;0.056118;1" dur="34s" begin="-5.47s" repeatCount="indefinite"/>
-    <path d="M959 178H231 l-8 -8 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.056118;1" dur="34s" begin="-5.47s" repeatCount="indefinite"/>
-    </path>
-    <g><animateMotion path="M959 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.056118;1" dur="34s" begin="-5.47s" repeatCount="indefinite"/>
+    <g><animateMotion path="M946 178H231 l-8 -8 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.055588;1" dur="34s" begin="-5.47s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <path d="M971 199H241 l-16 -16 H195" fill="none" stroke="#564B99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <use href="#via" x="277" y="199"/>
@@ -764,12 +760,12 @@
 <rect x="420.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="433.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="446.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="459.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="472.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="459.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="472.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="485.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="498.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="511.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="524.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="511.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="524.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="537.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="550.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="563.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
@@ -786,134 +782,133 @@
 <rect x="706.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="719.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="732.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="745.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="758.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="745.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="758.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="771.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="784.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="797.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="810.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="784.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="797.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="810.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="823.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="836.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="849.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="836.5" y="192" width="11" height="14" rx="2" fill="#22213F"/>
+<rect x="849.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="862.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="875.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="888.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="901.5" y="192" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="888.5" y="192" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="901.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="914.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="927.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
 <rect x="940.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="953.5" y="192" width="11" height="14" rx="2" fill="#5A4712"/>
-<rect x="472" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-4.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="459" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-4.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002230;0.041931;0.044607;1" dur="28s" begin="-4.2s" repeatCount="indefinite"/>
-    <path d="M478 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.044607;1" dur="28s" begin="-4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002200;0.041360;0.044000;1" dur="28s" begin="-4.2s" repeatCount="indefinite"/>
+    <path d="M465 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.044000;1" dur="28s" begin="-4.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M478 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.044607;1" dur="28s" begin="-4.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M465 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.044000;1" dur="28s" begin="-4.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="524" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-2.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="511" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-2.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002359;0.044348;0.047179;1" dur="28s" begin="-2.2s" repeatCount="indefinite"/>
-    <path d="M530 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.047179;1" dur="28s" begin="-2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002327;0.043744;0.046536;1" dur="28s" begin="-2.2s" repeatCount="indefinite"/>
+    <path d="M517 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.046536;1" dur="28s" begin="-2.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M530 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.047179;1" dur="28s" begin="-2.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M517 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.046536;1" dur="28s" begin="-2.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="758" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-0.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="745" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-0.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002930;0.055091;0.058607;1" dur="28s" begin="-0.2s" repeatCount="indefinite"/>
-    <path d="M764 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.058607;1" dur="28s" begin="-0.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002898;0.054486;0.057964;1" dur="28s" begin="-0.2s" repeatCount="indefinite"/>
+    <path d="M751 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.057964;1" dur="28s" begin="-0.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M764 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.058607;1" dur="28s" begin="-0.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M751 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.057964;1" dur="28s" begin="-0.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="797" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-26.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="784" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-26.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003027;0.056904;0.060536;1" dur="28s" begin="-26.2s" repeatCount="indefinite"/>
-    <path d="M803 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.060536;1" dur="28s" begin="-26.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.002995;0.056299;0.059893;1" dur="28s" begin="-26.2s" repeatCount="indefinite"/>
+    <path d="M790 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.059893;1" dur="28s" begin="-26.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M803 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.060536;1" dur="28s" begin="-26.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M790 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.059893;1" dur="28s" begin="-26.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="823" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-24.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="810" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-24.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003089;0.058079;0.061786;1" dur="28s" begin="-24.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003057;0.057474;0.061143;1" dur="28s" begin="-24.2s" repeatCount="indefinite"/>
+    <path d="M816 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.061143;1" dur="28s" begin="-24.2s" repeatCount="indefinite"/>
+    </path>
+    <g><animateMotion path="M816 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.061143;1" dur="28s" begin="-24.2s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
+<rect x="823" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-22.2s" dur="28s" repeatCount="indefinite"/></rect>
+<g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003089;0.058079;0.061786;1" dur="28s" begin="-22.2s" repeatCount="indefinite"/>
     <path d="M829 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.061786;1" dur="28s" begin="-24.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.061786;1" dur="28s" begin="-22.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M829 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.061786;1" dur="28s" begin="-24.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M829 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.061786;1" dur="28s" begin="-22.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="836" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-22.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="849" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-20.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003121;0.058683;0.062429;1" dur="28s" begin="-22.2s" repeatCount="indefinite"/>
-    <path d="M842 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.062429;1" dur="28s" begin="-22.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003154;0.059287;0.063071;1" dur="28s" begin="-20.2s" repeatCount="indefinite"/>
+    <path d="M855 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.063071;1" dur="28s" begin="-20.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M842 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.062429;1" dur="28s" begin="-22.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M855 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.063071;1" dur="28s" begin="-20.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="862" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-20.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="862" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-18.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003186;0.059891;0.063714;1" dur="28s" begin="-20.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003186;0.059891;0.063714;1" dur="28s" begin="-18.2s" repeatCount="indefinite"/>
     <path d="M868 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.063714;1" dur="28s" begin="-20.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.063714;1" dur="28s" begin="-18.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M868 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.063714;1" dur="28s" begin="-20.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M868 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.063714;1" dur="28s" begin="-18.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="875" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-18.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="875" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-16.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003216;0.060462;0.064321;1" dur="28s" begin="-18.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003216;0.060462;0.064321;1" dur="28s" begin="-16.2s" repeatCount="indefinite"/>
     <path d="M881 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.064321;1" dur="28s" begin="-18.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.064321;1" dur="28s" begin="-16.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M881 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.064321;1" dur="28s" begin="-18.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M881 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.064321;1" dur="28s" begin="-16.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="888" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-16.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="888" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-14.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003248;0.061066;0.064964;1" dur="28s" begin="-16.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003248;0.061066;0.064964;1" dur="28s" begin="-14.2s" repeatCount="indefinite"/>
     <path d="M894 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.064964;1" dur="28s" begin="-16.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.064964;1" dur="28s" begin="-14.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M894 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.064964;1" dur="28s" begin="-16.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M894 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.064964;1" dur="28s" begin="-14.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="901" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-14.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="901" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-12.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003280;0.061671;0.065607;1" dur="28s" begin="-14.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003280;0.061671;0.065607;1" dur="28s" begin="-12.2s" repeatCount="indefinite"/>
     <path d="M907 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.065607;1" dur="28s" begin="-14.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.065607;1" dur="28s" begin="-12.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M907 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.065607;1" dur="28s" begin="-14.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M907 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.065607;1" dur="28s" begin="-12.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="914" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-12.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="914" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-10.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003313;0.062275;0.066250;1" dur="28s" begin="-12.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003313;0.062275;0.066250;1" dur="28s" begin="-10.2s" repeatCount="indefinite"/>
     <path d="M920 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.066250;1" dur="28s" begin="-12.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.066250;1" dur="28s" begin="-10.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M920 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.066250;1" dur="28s" begin="-12.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M920 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.066250;1" dur="28s" begin="-10.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="927" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-10.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="927" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-8.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003345;0.062879;0.066893;1" dur="28s" begin="-10.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003345;0.062879;0.066893;1" dur="28s" begin="-8.2s" repeatCount="indefinite"/>
     <path d="M933 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.066893;1" dur="28s" begin="-10.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.066893;1" dur="28s" begin="-8.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M933 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.066893;1" dur="28s" begin="-10.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M933 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.066893;1" dur="28s" begin="-8.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="940" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-8.2s" dur="28s" repeatCount="indefinite"/></rect>
+<rect x="940" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-6.2s" dur="28s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003375;0.063450;0.067500;1" dur="28s" begin="-8.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003375;0.063450;0.067500;1" dur="28s" begin="-6.2s" repeatCount="indefinite"/>
     <path d="M946 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.067500;1" dur="28s" begin="-8.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.067500;1" dur="28s" begin="-6.2s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M946 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.067500;1" dur="28s" begin="-8.2s" repeatCount="indefinite"/>
-    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="953" y="192" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.021429;1" begin="-6.2s" dur="28s" repeatCount="indefinite"/></rect>
-<g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.003407;0.064054;0.068143;1" dur="28s" begin="-6.2s" repeatCount="indefinite"/>
-    <path d="M959 199H241 l-16 -16 H195" fill="none" pathLength="100" stroke="#FFC72C" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.068143;1" dur="28s" begin="-6.2s" repeatCount="indefinite"/>
-    </path>
-    <g><animateMotion path="M959 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.068143;1" dur="28s" begin="-6.2s" repeatCount="indefinite"/>
+    <g><animateMotion path="M946 199H241 l-16 -16 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.067500;1" dur="28s" begin="-6.2s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <path d="M971 220H251 l-24 -24 H195" fill="none" stroke="#564B99" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <use href="#via" x="277" y="220"/>
@@ -953,14 +948,14 @@
 <rect x="706.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="719.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="732.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="745.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="758.5" y="213" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="745.5" y="213" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="758.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="771.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="784.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="797.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="810.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="823.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="836.5" y="213" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="823.5" y="213" width="11" height="14" rx="2" fill="#5A4712"/>
+<rect x="836.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="849.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="862.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="875.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
@@ -968,23 +963,30 @@
 <rect x="901.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="914.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
 <rect x="927.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="940.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="953.5" y="213" width="11" height="14" rx="2" fill="#22213F"/>
-<rect x="758" y="213" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-0.93s" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="940.5" y="213" width="11" height="14" rx="2" fill="#9C7A10"/>
+<rect x="745" y="213" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.100000;1" begin="-4.93s" dur="6s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.020513;0.385635;0.410250;1" dur="4s" begin="-0.93s" repeatCount="indefinite"/>
-    <path d="M764 220H251 l-24 -24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.410250;1" dur="4s" begin="-0.93s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.013525;0.254270;0.270500;1" dur="6s" begin="-4.93s" repeatCount="indefinite"/>
+    <path d="M751 220H251 l-24 -24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.270500;1" dur="6s" begin="-4.93s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M764 220H251 l-24 -24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.410250;1" dur="4s" begin="-0.93s" repeatCount="indefinite"/>
+    <g><animateMotion path="M751 220H251 l-24 -24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.270500;1" dur="6s" begin="-4.93s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
-<rect x="836" y="213" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.150000;1" begin="-2.93s" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="823" y="213" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.100000;1" begin="-2.93s" dur="6s" repeatCount="indefinite"/></rect>
 <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.021850;0.410780;0.437000;1" dur="4s" begin="-2.93s" repeatCount="indefinite"/>
-    <path d="M842 220H251 l-24 -24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
-    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.437000;1" dur="4s" begin="-2.93s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.014417;0.271033;0.288333;1" dur="6s" begin="-2.93s" repeatCount="indefinite"/>
+    <path d="M829 220H251 l-24 -24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.288333;1" dur="6s" begin="-2.93s" repeatCount="indefinite"/>
     </path>
-    <g><animateMotion path="M842 220H251 l-24 -24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.437000;1" dur="4s" begin="-2.93s" repeatCount="indefinite"/>
+    <g><animateMotion path="M829 220H251 l-24 -24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.288333;1" dur="6s" begin="-2.93s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
+<rect x="940" y="213" width="12" height="14" rx="2" fill="#E8F4FF" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.100000;1" begin="-0.93s" dur="6s" repeatCount="indefinite"/></rect>
+<g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.015750;0.296100;0.315000;1" dur="6s" begin="-0.93s" repeatCount="indefinite"/>
+    <path d="M946 220H251 l-24 -24 H195" fill="none" pathLength="100" stroke="#FFD95A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 200">
+    <animate attributeName="stroke-dashoffset" values="7;-93;-93" keyTimes="0;0.315000;1" dur="6s" begin="-0.93s" repeatCount="indefinite"/>
+    </path>
+    <g><animateMotion path="M946 220H251 l-24 -24 H195" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.315000;1" dur="6s" begin="-0.93s" repeatCount="indefinite"/>
     <circle r="13" fill="url(#hot)"/><circle r="2.8" fill="white"/></g></g>
 <circle cx="137" cy="157" r="104" fill="url(#halo)"><animate attributeName="opacity" values=".22;.67;.22" dur="2s" repeatCount="indefinite"/></circle>
 <g transform="rotate(0 137 157)">
