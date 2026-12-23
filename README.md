@@ -18,7 +18,7 @@
   <a href="https://bsbora-demo.wittytree-5ccf34a7.northcentralus.azurecontainerapps.io/"><img src="assets/bsbora.svg" width="382" alt="BsBora · Abrir a demonstração do planejador de passeios no Distrito Federal"></a>
   <a href="https://confere-ai-chi.vercel.app/"><img src="assets/confereai.svg" width="382" alt="ConfereAI · Abrir a demonstração do assistente que checa notícias com fontes, evidências e nove critérios de confiança"></a>
   <br>
-  <a href="https://github.com/aleesousa/data-insights-pipeline"><img src="assets/pipeline.svg" width="382" alt="Data Insights Pipeline · Ver no GitHub o código que importa dados de uma API para o PostgreSQL e gera relatórios com IA local"></a>
+  <a href="https://github.com/aleesousa/data-insights-pipeline"><img src="assets/pipeline.svg" width="382" alt="Data Insights Pipeline · Ver no GitHub o código que importa dados de uma API para o PostgreSQL e gera relatórios com IA"></a>
   <a href="https://github.com/aleesousa/Triagem-TI"><img src="assets/triagem.svg" width="382" alt="Triagem-TI · Ver no GitHub o projeto em desenvolvimento que sugere categoria e prioridade de chamados de TI pelo texto"></a>
 </p>
 
